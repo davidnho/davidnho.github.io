@@ -154,6 +154,16 @@
     .projects-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
     .project-card { min-height: 230px; padding: 25px; display: flex; flex-direction: column; }
     .project-thumb { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border: 1px solid var(--line); border-radius: 12px; margin-bottom: 18px; }
+    .project-view-toolbar { display:flex; align-items:center; justify-content:flex-end; gap:8px; margin:-12px 0 18px; }
+    .view-label { color:var(--muted); font-size:.88rem; margin-right:4px; }
+    .view-toggle { display:inline-flex; align-items:center; gap:7px; padding:8px 13px; border:1px solid var(--line); border-radius:10px; background:var(--surface); color:var(--muted); font:inherit; font-size:.88rem; cursor:pointer; transition:.2s ease; }
+    .view-toggle:hover { border-color:var(--accent); color:var(--text); }
+    .view-toggle.active { background:var(--tag-bg); color:var(--accent-2); border-color:var(--accent); font-weight:700; }
+    .projects-grid.list-view { grid-template-columns:1fr; }
+    .projects-grid.list-view .project-card { display:grid; grid-template-columns:minmax(190px,28%) minmax(0,1fr); column-gap:24px; align-items:start; }
+    .projects-grid.list-view .project-thumb { grid-column:1; grid-row:1 / span 8; width:100%; margin:0; position:sticky; top:92px; }
+    .projects-grid.list-view .project-number, .projects-grid.list-view .project-card h3, .projects-grid.list-view .project-card p, .projects-grid.list-view .project-card .tags, .projects-grid.list-view .project-card > div[style] { grid-column:2; }
+    .projects-grid.list-view .project-card .tags { margin-top:0; }
     .project-number { color: var(--accent); font-size: .8rem; font-weight: 800; letter-spacing: .13em; }
     .project-card h3 { margin: 12px 0 8px; font-size: 1.25rem; }
     .project-card p { color: var(--muted); margin: 0 0 18px; }
@@ -184,6 +194,9 @@
       .hero { padding: 78px 0 65px; }
       section { padding: 58px 0; }
       .skills-grid, .projects-grid { grid-template-columns: 1fr; }
+      .projects-grid.list-view .project-card { display:flex; flex-direction:column; }
+      .projects-grid.list-view .project-thumb { position:static; margin-bottom:18px; }
+      .project-view-toolbar { justify-content:flex-start; }
       .experience-top { display: block; }
       .date { display: block; margin-top: 5px; }
       .contact-box { display: block; }
@@ -359,7 +372,12 @@
           <h2>Projects & Case Studies</h2>
           <p>Explore selected data engineering, analytics, and application projects. Each project includes a visual preview and links to its live demo, notebook, dashboard, workflow, or source code where available.</p>
         </div>
-        <div class="projects-grid">
+        <div class="project-view-toolbar" role="group" aria-label="Project display options">
+          <span class="view-label">View</span>
+          <button class="view-toggle active" id="gridViewBtn" type="button" aria-pressed="true"><span aria-hidden="true">▦</span> Grid</button>
+          <button class="view-toggle" id="listViewBtn" type="button" aria-pressed="false"><span aria-hidden="true">☷</span> List</button>
+        </div>
+        <div class="projects-grid" id="projectsGrid">
           <article class="project-card">
             <img class="project-thumb" src="assets/project-thumbnails/earthquake-pyspark.svg" alt="Global Earthquake Analytics — PySpark project thumbnail" loading="lazy" />
             <div class="project-number">DATA ENGINEERING · APACHE SPARK</div>
@@ -559,6 +577,25 @@
         if (themeSelect.value === "system") applyTheme("system");
       });
     }
+
+    // Project display preference: Grid or List.
+    const projectsGrid = document.getElementById("projectsGrid");
+    const gridViewBtn = document.getElementById("gridViewBtn");
+    const listViewBtn = document.getElementById("listViewBtn");
+    function setProjectView(view) {
+      const isList = view === "list";
+      projectsGrid.classList.toggle("list-view", isList);
+      gridViewBtn.classList.toggle("active", !isList);
+      listViewBtn.classList.toggle("active", isList);
+      gridViewBtn.setAttribute("aria-pressed", String(!isList));
+      listViewBtn.setAttribute("aria-pressed", String(isList));
+      try { localStorage.setItem("portfolio-project-view", isList ? "list" : "grid"); } catch (error) {}
+    }
+    let savedProjectView = "grid";
+    try { if (localStorage.getItem("portfolio-project-view") === "list") savedProjectView = "list"; } catch (error) {}
+    setProjectView(savedProjectView);
+    gridViewBtn.addEventListener("click", () => setProjectView("grid"));
+    listViewBtn.addEventListener("click", () => setProjectView("list"));
 
     const toggle = document.getElementById("menuToggle");
     const nav = document.getElementById("navLinks");
