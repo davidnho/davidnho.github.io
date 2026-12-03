@@ -153,6 +153,7 @@
     .tools { color: #c6d5e9; font-size: .86rem; }
     .projects-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
     .project-card { min-height: 230px; padding: 25px; display: flex; flex-direction: column; }
+    .project-thumb { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border: 1px solid var(--line); border-radius: 12px; margin-bottom: 18px; }
     .project-number { color: var(--accent); font-size: .8rem; font-weight: 800; letter-spacing: .13em; }
     .project-card h3 { margin: 12px 0 8px; font-size: 1.25rem; }
     .project-card p { color: var(--muted); margin: 0 0 18px; }
@@ -356,10 +357,11 @@
         <div class="section-heading">
           <div class="eyebrow">Selected work</div>
           <h2>Projects & Case Studies</h2>
-          <p>I'm preparing detailed project walkthroughs, architecture diagrams, code samples, and technical write-ups. Project details and repository links will be added here.</p>
+          <p>Explore selected data engineering, analytics, and application projects. Each project includes a visual preview and links to its live demo, notebook, dashboard, workflow, or source code where available.</p>
         </div>
         <div class="projects-grid">
           <article class="project-card">
+            <img class="project-thumb" src="assets/project-thumbnails/earthquake-pyspark.svg" alt="Global Earthquake Analytics — PySpark project thumbnail" loading="lazy" />
             <div class="project-number">DATA ENGINEERING · APACHE SPARK</div>
             <h3>Global Earthquake Analytics — PySpark</h3>
             <p>An end-to-end big-data analytics project using real earthquake events from the USGS API. The pipeline demonstrates a Bronze–Silver–Gold Medallion Architecture, data cleansing and validation, Spark SQL aggregations, and Parquet outputs. The notebook can be explored in Google Colab without installing Spark locally.</p>
@@ -374,6 +376,7 @@
           </article>
 
           <article class="project-card">
+            <img class="project-thumb" src="assets/project-thumbnails/airflow-dbt-duckdb.svg" alt="Airflow + dbt JSON/DuckDB Pipeline project thumbnail" loading="lazy" />
             <div class="project-number">DATA ENGINEERING · ORCHESTRATED ELT</div>
             <h3>Airflow + dbt JSON/DuckDB Pipeline</h3>
             <p>A batch ELT pipeline orchestrated by Apache Airflow and transformed with dbt. It converts sample customer and sales CSV files into Bronze JSON Lines, cleans and transforms the data with dbt and DuckDB, builds a Gold customer sales summary, and exports the result as JSON.</p>
@@ -387,6 +390,7 @@
             </div>
           </article>
           <article class="project-card">
+            <img class="project-thumb" src="assets/project-thumbnails/simple-sales-etl.svg" alt="Simple Sales ETL Pipeline project thumbnail" loading="lazy" />
             <div class="project-number">DATA ENGINEERING · AUTOMATED ETL</div>
             <h3>Simple Sales ETL Pipeline</h3>
             <p>An automated batch ETL pipeline that extracts sales records from CSV, validates and cleans data with Python and Pandas, and loads curated datasets into DuckDB. It also produces CSV and Parquet outputs and regional sales summaries, with Pytest data-quality checks.</p>
@@ -400,6 +404,7 @@
             </div>
           </article>
 <article class="project-card">
+            <img class="project-thumb" src="assets/project-thumbnails/excel-sales-lab.svg" alt="Sales Analytics Excel Lab project thumbnail" loading="lazy" />
             <div class="project-number">EXCEL PROJECT · 02</div>
             <h3>Sales Analytics Excel Lab</h3>
             <p>An Excel-based sales analytics project designed to explore sales performance and turn spreadsheet data into useful business insights. The workbook is available to download and explore.</p>
@@ -412,6 +417,7 @@
             </div>
           </article>
           <article class="project-card">
+            <img class="project-thumb" src="assets/project-thumbnails/titanic-tableau.svg" alt="Titanic Report — Survival Analysis project thumbnail" loading="lazy" />
             <div class="project-number">TABLEAU PROJECT · TITANIC</div>
             <h3>Titanic Report — Survival Analysis</h3>
             <p>An interactive Tableau report exploring the Titanic training dataset from Kaggle. The dashboard presents the dataset through visual analysis to support exploration of passenger information and survival patterns.</p>
@@ -424,6 +430,7 @@
             </div>
           </article>
           <article class="project-card">
+            <img class="project-thumb" src="assets/project-thumbnails/customer-tableau.svg" alt="Customer Analysis Dashboard project thumbnail" loading="lazy" />
             <div class="project-number">TABLEAU PROJECT · 03</div>
             <h3>Customer Analysis Dashboard</h3>
             <p>An interactive Tableau dashboard focused on customer analysis. The visualization presents customer-related data in an accessible dashboard format to support exploration of patterns and business insights.</p>
@@ -436,6 +443,7 @@
             </div>
           </article>
           <article class="project-card">
+            <img class="project-thumb" src="assets/project-thumbnails/react-counter.svg" alt="React Counter App project thumbnail" loading="lazy" />
             <div class="project-number">BEGINNER REACT PROJECT</div>
             <h3>React Counter App</h3>
             <p>A beginner-friendly React application built to practice the fundamentals of React through a simple interactive counter. It demonstrates component-based UI development, state updates, and handling user interactions.</p>
@@ -448,6 +456,7 @@
             </div>
           </article>
           <article class="project-card">
+            <img class="project-thumb" src="assets/project-thumbnails/resolvedesk.svg" alt="ResolveDesk — Support Workspace project thumbnail" loading="lazy" />
             <div class="project-number">REACT PROJECT · 05</div>
             <h3>ResolveDesk — Support Workspace</h3>
             <p>A deployed React-based support workspace project. Explore the live application to review its interface and workflow.</p>
@@ -460,6 +469,7 @@
             </div>
           </article>
           <article class="project-card">
+            <img class="project-thumb" src="assets/project-thumbnails/cocacola-powerbi.svg" alt="Coca-Cola Sales Dashboard — 2022 project thumbnail" loading="lazy" />
             <div class="project-number">POWER BI PROJECT · 04</div>
             <h3>Coca-Cola Sales Dashboard — 2022</h3>
             <p>An interactive Power BI sales dashboard providing an overview of Coca-Cola product sales performance across different regions and time periods. The report uses customized colors and visual settings to present the sales information in a clear, interactive format.</p>
