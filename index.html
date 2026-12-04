@@ -25,7 +25,6 @@
       --stat-bg: rgba(17, 28, 46, .75);
       --tag-bg: rgba(88, 166, 255, .09);
       --tag-text: #c8d7eb;
-      --contact-bg: linear-gradient(120deg, rgba(29, 76, 125, .45), rgba(17, 28, 46, .95));
       --button-primary-text: #07111f;
       --max: 1120px;
       --radius: 18px;
@@ -46,7 +45,6 @@
       --stat-bg: #f8fafd;
       --tag-bg: rgba(23, 105, 170, .08);
       --tag-text: #244b70;
-      --contact-bg: linear-gradient(120deg, #e3effb, #f8fafd);
       --button-primary-text: #ffffff;
     }
     @media (prefers-color-scheme: light) {
@@ -65,7 +63,6 @@
         --stat-bg: #f8fafd;
         --tag-bg: rgba(23, 105, 170, .08);
         --tag-text: #244b70;
-        --contact-bg: linear-gradient(120deg, #e3effb, #f8fafd);
         --button-primary-text: #ffffff;
       }
     }
@@ -174,10 +171,6 @@
     .education-card h3 { margin: 0 0 5px; }
     .education-card p { margin: 0; color: var(--muted); }
     .cert-list { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 13px; }
-    .contact-box { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 30px; background: var(--contact-bg); border: 1px solid rgba(88, 166, 255, .28); border-radius: var(--radius); }
-    .contact-box h2 { margin: 0 0 8px; font-size: clamp(1.7rem, 4vw, 2.4rem); }
-    .contact-box p { margin: 0; color: var(--muted); }
-    .contact-links { display: flex; flex-wrap: wrap; gap: 10px; }
     footer { border-top: 1px solid var(--line); padding: 25px 0; color: var(--muted); font-size: .85rem; }
     .footer-inner { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
     @media (max-width: 850px) {
@@ -199,8 +192,6 @@
       .project-view-toolbar { justify-content:flex-start; }
       .experience-top { display: block; }
       .date { display: block; margin-top: 5px; }
-      .contact-box { display: block; }
-      .contact-links { margin-top: 20px; }
       .stats { grid-template-columns: 1fr 1fr; }
     }
   </style>
@@ -244,7 +235,6 @@
         </p>
         <div class="hero-actions">
           <a class="button primary" href="#projects">Explore My Work</a>
-          <a class="button secondary" href="mailto:noelsdavid@gmail.com">Contact Me</a>
           <a class="button secondary" href="https://www.linkedin.com/in/noelsdavid" target="_blank" rel="noopener">LinkedIn ↗</a>
         </div>
         <div class="hero-meta">
