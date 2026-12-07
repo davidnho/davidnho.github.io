@@ -195,7 +195,7 @@
       <a class="brand" href="#home">NOEL<span>.</span></a>
       <nav class="nav-links" id="navLinks" aria-label="Main navigation">
         <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a>
-        <a href="#projects">Projects</a>
+        <a href="#featured">Featured</a><a href="#projects">Projects</a>
       </nav>
       <div class="nav-actions">
         <label class="theme-picker" for="themeSelect"><span>Theme</span>
@@ -354,12 +354,45 @@
       </div>
     </section>
 
+    <section id="featured">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">Selected technical work</div>
+          <h2>Featured Data Engineering Case Studies</h2>
+          <p>Three deeper project walkthroughs covering data ingestion, transformation, orchestration, validation, and analytical outputs. Each case study includes its architecture, implementation details, testing approach, and project links.</p>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-number">01 · APACHE SPARK</div>
+            <h3>Global Earthquake Analytics</h3>
+            <p>Process real USGS earthquake events through Bronze, Silver, and Gold layers using PySpark. Includes data validation, analytical aggregates, and a Streamlit exploration dashboard.</p>
+            <div class="tags"><span class="tag">PySpark</span><span class="tag">Spark SQL</span><span class="tag">USGS API</span><span class="tag">Medallion Architecture</span></div>
+            <div style="margin-top:20px"><a class="button primary" href="case-studies/global-earthquake-analytics.html">Read Technical Case Study ↗</a></div>
+          </article>
+          <article class="project-card">
+            <div class="project-number">02 · ORCHESTRATED ELT</div>
+            <h3>Airflow + dbt + DuckDB Pipeline</h3>
+            <p>Orchestrate CSV-to-JSONL ingestion, dbt transformations, DuckDB analytics, data tests, and scheduled GitHub Actions execution.</p>
+            <div class="tags"><span class="tag">Apache Airflow</span><span class="tag">dbt</span><span class="tag">DuckDB</span><span class="tag">GitHub Actions</span></div>
+            <div style="margin-top:20px"><a class="button primary" href="case-studies/airflow-dbt-duckdb.html">Read Technical Case Study ↗</a></div>
+          </article>
+          <article class="project-card">
+            <div class="project-number">03 · AUTOMATED BATCH ETL</div>
+            <h3>Simple Sales ETL Pipeline</h3>
+            <p>Validate and clean sales CSV records with Python and Pandas, load curated data into DuckDB, publish CSV and Parquet outputs, and run Pytest checks.</p>
+            <div class="tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">DuckDB</span><span class="tag">Pytest</span></div>
+            <div style="margin-top:20px"><a class="button primary" href="case-studies/simple-sales-etl.html">Read Technical Case Study ↗</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section id="projects">
       <div class="container">
         <div class="section-heading">
           <div class="eyebrow">Selected work</div>
-          <h2>Projects & Case Studies</h2>
-          <p>Explore selected data engineering, analytics, and application projects. Each project includes a visual preview and links to its live demo, notebook, dashboard, workflow, or source code where available.</p>
+          <h2>All Projects</h2>
+          <p>Browse the complete project collection, including data engineering, analytics, business intelligence, and application development work. The three featured Data Engineering projects above include detailed technical case studies.</p>
         </div>
         <div class="project-view-toolbar" role="group" aria-label="Project display options">
           <span class="view-label">View</span>
