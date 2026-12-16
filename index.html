@@ -7,9 +7,31 @@
 
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Noel S. David — Data Engineer specializing in SQL, ETL/ELT, data warehousing, Python, and analytics engineering." />
+  <meta name="description" content="Noel S. David is a Data Engineer and SQL Developer with 7+ years of experience in SQL, ETL/ELT, data warehousing, Python, and analytics. Explore technical case studies and projects." />
   <meta name="theme-color" content="#0b1220" />
-  <title>Noel S. David | Data Engineer</title>
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Noel S. David | Data Engineer & SQL Developer" />
+  <meta property="og:description" content="7+ years in data engineering, SQL, ETL/ELT, and data warehousing. Explore practical data engineering projects and technical case studies." />
+  <meta property="og:url" content="https://davidnho.github.io/" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Noel S. David | Data Engineer" />
+  <meta name="twitter:description" content="Data Engineer and SQL Developer · 7+ years · SQL, ETL/ELT, Python, and analytics engineering." />
+  <link rel="canonical" href="https://davidnho.github.io/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Noel S. David",
+    "url": "https://davidnho.github.io/",
+    "jobTitle": "Data Engineer",
+    "description": "Data Engineer and SQL Developer with 7+ years of experience in SQL, ETL/ELT, data warehousing, and analytics.",
+    "sameAs": [
+      "https://www.linkedin.com/in/noelsdavid",
+      "https://github.com/davidnho"
+    ]
+  }
+  </script>
+  <title>Noel S. David | Data Engineer & SQL Developer</title>
   <style>
     :root {
       --bg: #0b1220;
@@ -168,9 +190,30 @@
     .cert-list { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 13px; }
     footer { border-top: 1px solid var(--line); padding: 25px 0; color: var(--muted); font-size: .85rem; }
     .footer-inner { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    .architecture-flow { display:grid; grid-template-columns:1fr auto 1fr auto 1fr auto 1fr; gap:10px; align-items:stretch; }
+    .architecture-stage { min-width:0; padding:18px; border:1px solid var(--line); border-radius:14px; background:var(--panel-bg); }
+    .architecture-stage span { color:var(--accent-2); font-size:.7rem; font-weight:800; letter-spacing:.1em; }
+    .architecture-stage h3 { margin:8px 0 5px; font-size:1rem; }
+    .architecture-stage p { margin:0; color:var(--muted); font-size:.86rem; }
+    .architecture-arrow { align-self:center; color:var(--accent); font-size:1.35rem; font-weight:800; }
+    .architecture-footnote { color:var(--muted); font-size:.88rem; margin:14px 0 22px; }
+    .evidence-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
+    .evidence-card { display:flex; flex-direction:column; gap:8px; padding:19px; border:1px solid var(--line); border-radius:14px; background:var(--stat-bg); }
+    .evidence-card strong { color:var(--text); }
+    .evidence-card span { color:var(--muted); font-size:.88rem; }
+    .evidence-card a { color:var(--accent-2); font-size:.88rem; font-weight:700; margin-top:auto; padding-top:6px; }
+    .contact-panel { display:flex; align-items:center; justify-content:space-between; gap:24px; padding:26px; border:1px solid var(--line); border-radius:var(--radius); background:var(--panel-bg); }
+    .contact-panel strong,.contact-panel span { display:block; }
+    .contact-panel strong { font-size:1.2rem; }
+    .contact-panel span { color:var(--muted); }
+    .contact-actions { display:flex; flex-wrap:wrap; gap:10px; }
     @media (max-width: 850px) {
       .skills-grid { grid-template-columns: repeat(2, 1fr); }
       .about-grid, .education-grid { grid-template-columns: 1fr; }
+      .architecture-flow { grid-template-columns:1fr; }
+      .architecture-arrow { transform:rotate(90deg); justify-self:center; }
+      .evidence-grid { grid-template-columns:1fr; }
+      .contact-panel { align-items:flex-start; flex-direction:column; }
     }
     @media (max-width: 640px) {
       .container { width: min(100% - 30px, var(--max)); }
@@ -182,6 +225,8 @@
       .hero { padding: 78px 0 65px; }
       section { padding: 58px 0; }
       .skills-grid, .projects-grid { grid-template-columns: 1fr; }
+      .contact-actions { width:100%; }
+      .contact-actions .button { flex:1 1 100%; }
       .project-view-toolbar { justify-content:flex-start; }
       .experience-top { display: block; }
       .date { display: block; margin-top: 5px; }
@@ -194,8 +239,8 @@
     <div class="container nav">
       <a class="brand" href="#home">NOEL<span>.</span></a>
       <nav class="nav-links" id="navLinks" aria-label="Main navigation">
-        <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a>
-        <a href="#featured">Featured</a><a href="#projects">Projects</a>
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#architecture">Architecture</a><a href="#experience">Experience</a>
+        <a href="#featured">Featured</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
       </nav>
       <div class="nav-actions">
         <label class="theme-picker" for="themeSelect"><span>Theme</span>
@@ -214,21 +259,17 @@
     <section class="hero" id="home" style="border-top:0">
       <div class="container">
         <div class="eyebrow">Data Engineer · SQL & ETL/ELT Specialist</div>
-        <h1>Building reliable data pipelines.<br /><span>Turning data into insight.</span></h1>
+        <h1>Noel S. David<br /><span>Data Engineer</span></h1>
         <p class="hero-copy">
-          I'm <strong>Noel S. David</strong>, a Data Engineer and SQL Developer with 7+ years 
-          of experience across data engineering, 
-          ETL development, data warehousing, and analytics.
+          Data Engineer and SQL Developer with <strong>7+ years of experience</strong> building and supporting data pipelines, enterprise ETL solutions, and analytical datasets.
         </p>
         <p class="hero-copy">
-          I design, develop, and maintain reliable data pipelines and enterprise data integration 
-          solutions using SQL, database technologies, ETL tools, and data integration platforms. 
-          My focus is on automating data workflows, improving data quality, optimizing data processing, 
-          and delivering trustworthy information for reporting and analytics.
+          Core strengths: SQL, SSIS, Informatica BDM, Matillion, Python, data warehousing, and data integration. Hands-on portfolio work extends into PySpark, dbt, Airflow, DuckDB, and modern analytics engineering.
         </p>
         <div class="hero-actions">
-          <a class="button primary" href="#projects">Explore My Work</a>
-          <a class="button secondary" href="https://www.linkedin.com/in/noelsdavid" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a class="button primary" href="https://noeldavidresume.vercel.app" target="_blank" rel="noopener">View Interactive Resume ↗</a>
+          <a class="button secondary" href="#featured">Explore Technical Case Studies</a>
+          <a class="button secondary" href="mailto:noelsdavid@gmail.com">Contact Me</a>
         </div>
         <div class="hero-meta">
           <span>San Fernando, Pampanga, Philippines</span>
@@ -279,15 +320,41 @@
         <div class="section-heading">
           <div class="eyebrow">Technical toolkit</div>
           <h2>Skills & Technologies</h2>
-          <p>A practical mix of data engineering, database, cloud, analytics, and development tools.</p>
+          <p>Core professional experience is separated from technologies demonstrated through hands-on portfolio projects.</p>
         </div>
         <div class="skills-grid">
-          <article class="skill-card"><h3>SQL & Programming</h3><div class="tags"><span class="tag">SQL / T-SQL</span><span class="tag">Python</span><span class="tag">JavaScript</span><span class="tag">PHP</span><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">VBA</span></div></article>
-          <article class="skill-card"><h3>ETL / ELT & Orchestration</h3><div class="tags"><span class="tag">SSIS</span><span class="tag">Informatica BDM</span><span class="tag">Matillion</span><span class="tag">dbt Cloud</span><span class="tag">Apache Airflow</span></div></article>
-          <article class="skill-card"><h3>Data Warehousing & Modelling</h3><div class="tags"><span class="tag">Data Warehousing</span><span class="tag">Dimensional Modelling</span><span class="tag">Fact & Dimension Tables</span><span class="tag">SCD Type 2</span><span class="tag">Medallion Architecture</span></div></article>
-          <article class="skill-card"><h3>Cloud & Data Platforms</h3><div class="tags"><span class="tag">AWS S3</span><span class="tag">Google Cloud</span><span class="tag">BigQuery</span><span class="tag">Azure</span><span class="tag">Alibaba Cloud DataWorks</span></div></article>
-          <article class="skill-card"><h3>Databases & Big Data</h3><div class="tags"><span class="tag">SQL Server</span><span class="tag">MySQL</span><span class="tag">PostgreSQL</span><span class="tag">Snowflake</span><span class="tag">MongoDB</span><span class="tag">OceanBase</span><span class="tag">Hive</span><span class="tag">Spark</span></div></article>
-          <article class="skill-card"><h3>Application Development & BI</h3><div class="tags"><span class="tag">ReactJS</span><span class="tag">FastAPI</span><span class="tag">Power BI</span><span class="tag">SSRS</span><span class="tag">Tableau</span><span class="tag">Apache Kafka</span><span class="tag">Datadog</span><span class="tag">Git & GitHub</span><span class="tag">Jira</span><span class="tag">VS Code</span></div></article>
+          <article class="skill-card"><h3>Professional Data Engineering</h3><div class="tags"><span class="tag">SQL / T-SQL</span><span class="tag">SSIS</span><span class="tag">Informatica BDM</span><span class="tag">Matillion</span><span class="tag">ETL Development</span><span class="tag">Data Integration</span></div></article>
+          <article class="skill-card"><h3>Programming & Data Processing</h3><div class="tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">VBA</span><span class="tag">SQL Optimization</span></div></article>
+          <article class="skill-card"><h3>Warehousing & Data Modelling</h3><div class="tags"><span class="tag">Data Warehousing</span><span class="tag">Dimensional Modelling</span><span class="tag">Fact & Dimension Tables</span><span class="tag">SCD Concepts</span><span class="tag">Medallion Architecture</span></div></article>
+          <article class="skill-card"><h3>Portfolio: Modern Data Stack</h3><div class="tags"><span class="tag">PySpark</span><span class="tag">dbt Core</span><span class="tag">Apache Airflow</span><span class="tag">DuckDB</span><span class="tag">GitHub Actions</span><span class="tag">Parquet</span></div></article>
+          <article class="skill-card"><h3>Databases & Cloud Platforms</h3><div class="tags"><span class="tag">SQL Server</span><span class="tag">MySQL</span><span class="tag">PostgreSQL</span><span class="tag">Snowflake</span><span class="tag">BigQuery</span><span class="tag">MongoDB</span><span class="tag">AWS S3</span><span class="tag">Azure</span><span class="tag">Alibaba Cloud DataWorks</span></div></article>
+          <article class="skill-card"><h3>BI, Development & Delivery</h3><div class="tags"><span class="tag">Power BI</span><span class="tag">Tableau</span><span class="tag">SSRS</span><span class="tag">Apache Kafka</span><span class="tag">Datadog</span><span class="tag">Git & GitHub</span><span class="tag">ReactJS / FastAPI</span><span class="tag">Jira</span><span class="tag">VS Code</span></div></article>
+        </div>
+        <p class="project-note">The Modern Data Stack technologies above are demonstrated in portfolio projects and should not be read as claims of equivalent production experience.</p>
+      </div>
+    </section>
+
+    <section id="architecture">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">How I build data solutions</div>
+          <h2>Data Engineering Approach</h2>
+          <p>A practical view of the stages I work with across ingestion, transformation, data quality, orchestration, and analytics. Individual projects use the components relevant to their scope.</p>
+        </div>
+        <div class="architecture-flow" aria-label="Illustrative data engineering workflow">
+          <article class="architecture-stage"><span>01 · INGEST</span><h3>Data Sources</h3><p>CSV files · JSON · REST APIs · relational databases</p></article>
+          <div class="architecture-arrow" aria-hidden="true">→</div>
+          <article class="architecture-stage"><span>02 · PROCESS</span><h3>Ingestion & Transformation</h3><p>Python · SQL · SSIS · Matillion · PySpark · dbt</p></article>
+          <div class="architecture-arrow" aria-hidden="true">→</div>
+          <article class="architecture-stage"><span>03 · ORGANIZE</span><h3>Curated Data</h3><p>Bronze · Silver · Gold · DuckDB · warehouse models</p></article>
+          <div class="architecture-arrow" aria-hidden="true">→</div>
+          <article class="architecture-stage"><span>04 · DELIVER</span><h3>Analytics & Reporting</h3><p>Power BI · Tableau · SQL analytics · Parquet</p></article>
+        </div>
+        <div class="architecture-footnote">Orchestration, automated testing, and monitoring are applied where appropriate to the project design.</div>
+        <div class="evidence-grid">
+          <article class="evidence-card"><strong>USGS API → PySpark</strong><span>Bronze–Silver–Gold transformations, validation, and analytical aggregates.</span><a href="case-studies/global-earthquake-analytics.html">Explore earthquake case study ↗</a></article>
+          <article class="evidence-card"><strong>Airflow → dbt → DuckDB</strong><span>JSON Lines ingestion, dbt tests, Gold customer sales model, and scheduled workflow.</span><a href="case-studies/airflow-dbt-duckdb.html">Explore orchestration case study ↗</a></article>
+          <article class="evidence-card"><strong>Python → DuckDB</strong><span>CSV validation, duplicate handling, Pytest checks, and CSV / Parquet outputs.</span><a href="case-studies/simple-sales-etl.html">Explore batch ETL case study ↗</a></article>
         </div>
       </div>
     </section>
@@ -549,9 +616,28 @@
       </div>
     </section>
 
+    <section id="contact">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">Let's connect</div>
+          <h2>Contact</h2>
+          <p>Interested in Data Engineer, Senior Data Engineer, ETL Developer, or Analytics Engineer opportunities. Feel free to reach out.</p>
+        </div>
+        <div class="contact-panel">
+          <div><strong>Noel S. David</strong><span>Data Engineer · SQL & ETL/ELT Specialist</span></div>
+          <div class="contact-actions">
+            <a class="button primary" href="mailto:noelsdavid@gmail.com">Email Me ↗</a>
+            <a class="button secondary" href="https://www.linkedin.com/in/noelsdavid" target="_blank" rel="noopener">LinkedIn ↗</a>
+            <a class="button secondary" href="https://github.com/davidnho" target="_blank" rel="noopener">GitHub ↗</a>
+            <a class="button secondary" href="https://noeldavidresume.vercel.app" target="_blank" rel="noopener">Interactive Resume ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
   </main>
 
-  <footer><div class="container footer-inner"><span>© <span id="year"></span> Noel S. David. All rights reserved.</span><span>Designed for GitHub Pages · Built with HTML, CSS & JavaScript</span></div></footer>
+  <footer><div class="container footer-inner"><span>© <span id="year"></span> Noel S. David. All rights reserved.</span><span>Data Engineering · SQL · ETL/ELT · Analytics</span></div></footer>
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();
 
