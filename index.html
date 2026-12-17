@@ -1,22 +1,37 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-    <link rel="alternate icon" type="image/png" href="assets/favicon-32.png">
-    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="alternate icon" type="image/png" href="assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Noel S. David is a Data Engineer and SQL Developer with 7+ years of experience in SQL, ETL/ELT, data warehousing, Python, and analytics. Explore technical case studies and projects." />
+  <meta name="description"
+    content="Noel S. David is a Data Engineer and SQL Developer with 7+ years of experience in SQL, ETL/ELT, data warehousing, Python, and analytics. Explore technical case studies and projects." />
   <meta name="theme-color" content="#0b1220" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Noel S. David | Data Engineer & SQL Developer" />
-  <meta property="og:description" content="7+ years in data engineering, SQL, ETL/ELT, and data warehousing. Explore practical data engineering projects and technical case studies." />
+  <meta property="og:description"
+    content="7+ years in data engineering, SQL, ETL/ELT, and data warehousing. Explore practical data engineering projects and technical case studies." />
   <meta property="og:url" content="https://davidnho.github.io/" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Noel S. David | Data Engineer" />
-  <meta name="twitter:description" content="Data Engineer and SQL Developer · 7+ years · SQL, ETL/ELT, Python, and analytics engineering." />
+  <meta name="twitter:description"
+    content="Data Engineer and SQL Developer · 7+ years · SQL, ETL/ELT, Python, and analytics engineering." />
+  <meta property="og:title" content="Noel S. David | Data Engineer" />
+
+  <meta property="og:description"
+    content="Data Engineer specializing in SQL, Python, PySpark, dbt, and ETL pipelines." />
+
+  <meta property="og:image" content="https://noeldavidresume.vercel.app/og-image.png" />
+
+  <meta property="og:url" content="https://noeldavidresume.vercel.app" />
+
+  <meta property="og:type" content="website" />
   <link rel="canonical" href="https://davidnho.github.io/" />
+
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -69,6 +84,7 @@
       --tag-text: #244b70;
       --button-primary-text: #ffffff;
     }
+
     @media (prefers-color-scheme: light) {
       body[data-theme="system"] {
         color-scheme: light;
@@ -88,8 +104,15 @@
         --button-primary-text: #ffffff;
       }
     }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
       margin: 0;
       color: var(--text);
@@ -99,147 +122,684 @@
       font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       line-height: 1.65;
     }
-    a { color: inherit; text-decoration: none; }
-    a:hover { color: var(--accent-2); }
-    .container { width: min(var(--max), calc(100% - 40px)); margin: 0 auto; }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    a:hover {
+      color: var(--accent-2);
+    }
+
+    .container {
+      width: min(var(--max), calc(100% - 40px));
+      margin: 0 auto;
+    }
+
     .site-header {
-      position: sticky; top: 0; z-index: 20;
+      position: sticky;
+      top: 0;
+      z-index: 20;
       background: var(--header-bg);
       backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--line);
     }
-    .nav { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
-    .brand { font-weight: 800; letter-spacing: .02em; font-size: 1.04rem; }
-    .brand span { color: var(--accent); }
-    .nav-links { display: flex; align-items: center; gap: 24px; color: var(--muted); font-size: .92rem; margin-left: auto; }
-    .nav-links a:hover { color: var(--text); }
 
-    .nav-actions { display: flex; align-items: center; gap: 12px; margin-left: 24px; justify-content: flex-end; }
+    .nav {
+      min-height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      font-weight: 800;
+      letter-spacing: .02em;
+      font-size: 1.04rem;
+    }
+
+    .brand span {
+      color: var(--accent);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      color: var(--muted);
+      font-size: .92rem;
+      margin-left: auto;
+    }
+
+    .nav-links a:hover {
+      color: var(--text);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-left: 24px;
+      justify-content: flex-end;
+    }
+
     .theme-picker {
-      display: inline-flex; align-items: center; gap: 8px;
-      color: var(--muted); font-size: .86rem; white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--muted);
+      font-size: .86rem;
+      white-space: nowrap;
     }
+
     .theme-picker select {
-      appearance: none; -webkit-appearance: none;
-      color: var(--text); background: var(--surface);
-      border: 1px solid var(--line); border-radius: 10px;
-      padding: 8px 32px 8px 11px; font: inherit; cursor: pointer;
+      appearance: none;
+      -webkit-appearance: none;
+      color: var(--text);
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 8px 32px 8px 11px;
+      font: inherit;
+      cursor: pointer;
       background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='m2 4 4 4 4-4' fill='none' stroke='%23899ab0' stroke-width='1.5'/%3E%3C/svg%3E");
-      background-repeat: no-repeat; background-position: right 11px center;
+      background-repeat: no-repeat;
+      background-position: right 11px center;
     }
-    .theme-picker select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-    .menu-toggle { display: none; border: 1px solid var(--line); color: var(--text); background: var(--surface); border-radius: 10px; padding: 8px 12px; }
-    .hero { padding: 104px 0 88px; }
-    .eyebrow { color: var(--accent-2); font-weight: 700; letter-spacing: .16em; text-transform: uppercase; font-size: .76rem; }
-    h1 { max-width: 850px; margin: 16px 0 18px; font-size: clamp(2.7rem, 7vw, 5.3rem); line-height: 1.04; letter-spacing: -.055em; }
-    h1 span { color: var(--accent); }
-    .hero-copy { max-width: 760px; color: var(--muted); font-size: clamp(1.05rem, 2vw, 1.22rem); }
-    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
-    .button { display: inline-flex; align-items: center; justify-content: center; padding: 11px 18px; border-radius: 999px; font-weight: 700; font-size: .92rem; border: 1px solid var(--line); transition: .2s ease; }
-    .button.primary { background: var(--accent); color: var(--button-primary-text); border-color: var(--accent); }
-    .button.primary:hover { background: var(--accent-2); color: var(--button-primary-text); transform: translateY(-2px); }
-    .button.secondary:hover { border-color: var(--accent); color: var(--accent-2); transform: translateY(-2px); }
-    .hero-meta { display: flex; flex-wrap: wrap; gap: 18px 28px; margin-top: 34px; color: var(--muted); font-size: .9rem; }
-    .hero-meta span::before { content: "•"; color: var(--accent); margin-right: 9px; }
-    section { padding: 76px 0; border-top: 1px solid var(--line); }
-    .section-heading { margin-bottom: 32px; }
-    .section-heading h2 { margin: 7px 0 8px; font-size: clamp(1.9rem, 4vw, 2.65rem); letter-spacing: -.04em; }
-    .section-heading p { color: var(--muted); max-width: 720px; margin: 0; }
-    .about-grid { display: grid; grid-template-columns: 1.25fr .75fr; gap: 28px; align-items: start; }
-    .panel, .skill-card, .experience-card, .project-card, .education-card {
+
+    .theme-picker select:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .menu-toggle {
+      display: none;
+      border: 1px solid var(--line);
+      color: var(--text);
+      background: var(--surface);
+      border-radius: 10px;
+      padding: 8px 12px;
+    }
+
+    .hero {
+      padding: 104px 0 88px;
+    }
+
+    .eyebrow {
+      color: var(--accent-2);
+      font-weight: 700;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      font-size: .76rem;
+    }
+
+    h1 {
+      max-width: 850px;
+      margin: 16px 0 18px;
+      font-size: clamp(2.7rem, 7vw, 5.3rem);
+      line-height: 1.04;
+      letter-spacing: -.055em;
+    }
+
+    h1 span {
+      color: var(--accent);
+    }
+
+    .hero-copy {
+      max-width: 760px;
+      color: var(--muted);
+      font-size: clamp(1.05rem, 2vw, 1.22rem);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 30px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 11px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: .92rem;
+      border: 1px solid var(--line);
+      transition: .2s ease;
+    }
+
+    .button.primary {
+      background: var(--accent);
+      color: var(--button-primary-text);
+      border-color: var(--accent);
+    }
+
+    .button.primary:hover {
+      background: var(--accent-2);
+      color: var(--button-primary-text);
+      transform: translateY(-2px);
+    }
+
+    .button.secondary:hover {
+      border-color: var(--accent);
+      color: var(--accent-2);
+      transform: translateY(-2px);
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px 28px;
+      margin-top: 34px;
+      color: var(--muted);
+      font-size: .9rem;
+    }
+
+    .hero-meta span::before {
+      content: "•";
+      color: var(--accent);
+      margin-right: 9px;
+    }
+
+    section {
+      padding: 76px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .section-heading {
+      margin-bottom: 32px;
+    }
+
+    .section-heading h2 {
+      margin: 7px 0 8px;
+      font-size: clamp(1.9rem, 4vw, 2.65rem);
+      letter-spacing: -.04em;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      max-width: 720px;
+      margin: 0;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.25fr .75fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .panel,
+    .skill-card,
+    .experience-card,
+    .project-card,
+    .education-card {
       background: var(--panel-bg);
-      border: 1px solid var(--line); border-radius: var(--radius);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
     }
-    .panel { padding: 28px; }
-    .panel p { color: var(--muted); margin: 0 0 14px; }
-    .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-    .stat { padding: 20px; border: 1px solid var(--line); border-radius: 14px; background: var(--stat-bg); }
-    .stat strong { display: block; font-size: 1.75rem; color: var(--accent-2); line-height: 1.2; }
-    .stat span { color: var(--muted); font-size: .85rem; }
-    .skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-    .skill-card { padding: 22px; }
-    .skill-card h3 { margin: 0 0 14px; font-size: 1.05rem; }
-    .tags { display: flex; flex-wrap: wrap; gap: 8px; }
-    .tag { color: var(--tag-text); background: var(--tag-bg); border: 1px solid rgba(88, 166, 255, .2); border-radius: 999px; padding: 5px 10px; font-size: .81rem; }
-    .experience-list { display: grid; gap: 15px; }
-    .experience-card { padding: 23px 25px; }
-    .experience-top { display: flex; justify-content: space-between; gap: 18px; align-items: flex-start; }
-    .experience-card h3 { margin: 0; font-size: 1.12rem; }
-    .role { color: var(--accent-2); font-weight: 650; margin-top: 2px; }
-    .date { white-space: nowrap; color: var(--muted); font-size: .88rem; }
-    .experience-card ul { color: var(--muted); margin: 13px 0 12px; padding-left: 19px; }
-    .experience-card li { margin: 5px 0; }
-    .tools { color: #c6d5e9; font-size: .86rem; }
-    .projects-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
-    .project-card { min-height: 230px; padding: 25px; display: flex; flex-direction: column; }
-    .project-view-toolbar { display:flex; align-items:center; justify-content:flex-end; gap:8px; margin:-12px 0 18px; }
-    .view-label { color:var(--muted); font-size:.88rem; margin-right:4px; }
-    .view-toggle { display:inline-flex; align-items:center; gap:7px; padding:8px 13px; border:1px solid var(--line); border-radius:10px; background:var(--surface); color:var(--muted); font:inherit; font-size:.88rem; cursor:pointer; transition:.2s ease; }
-    .view-toggle:hover { border-color:var(--accent); color:var(--text); }
-    .view-toggle.active { background:var(--tag-bg); color:var(--accent-2); border-color:var(--accent); font-weight:700; }
-    .projects-grid.list-view { grid-template-columns:1fr; }
-    .project-number { color: var(--accent); font-size: .8rem; font-weight: 800; letter-spacing: .13em; }
-    .project-card h3 { margin: 12px 0 8px; font-size: 1.25rem; }
-    .project-card p { color: var(--muted); margin: 0 0 18px; }
-    .project-card .tags { margin-top: auto; }
-    .project-note { color: var(--muted); font-size: .9rem; margin-top: 16px; }
-    .education-grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 18px; }
-    .education-card { padding: 24px; }
-    .education-card h3 { margin: 0 0 5px; }
-    .education-card p { margin: 0; color: var(--muted); }
-    .cert-list { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 13px; }
-    footer { border-top: 1px solid var(--line); padding: 25px 0; color: var(--muted); font-size: .85rem; }
-    .footer-inner { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
-    .architecture-flow { display:grid; grid-template-columns:1fr auto 1fr auto 1fr auto 1fr; gap:10px; align-items:stretch; }
-    .architecture-stage { min-width:0; padding:18px; border:1px solid var(--line); border-radius:14px; background:var(--panel-bg); }
-    .architecture-stage span { color:var(--accent-2); font-size:.7rem; font-weight:800; letter-spacing:.1em; }
-    .architecture-stage h3 { margin:8px 0 5px; font-size:1rem; }
-    .architecture-stage p { margin:0; color:var(--muted); font-size:.86rem; }
-    .architecture-arrow { align-self:center; color:var(--accent); font-size:1.35rem; font-weight:800; }
-    .architecture-footnote { color:var(--muted); font-size:.88rem; margin:14px 0 22px; }
-    .evidence-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
-    .evidence-card { display:flex; flex-direction:column; gap:8px; padding:19px; border:1px solid var(--line); border-radius:14px; background:var(--stat-bg); }
-    .evidence-card strong { color:var(--text); }
-    .evidence-card span { color:var(--muted); font-size:.88rem; }
-    .evidence-card a { color:var(--accent-2); font-size:.88rem; font-weight:700; margin-top:auto; padding-top:6px; }
-    .contact-panel { display:flex; align-items:center; justify-content:space-between; gap:24px; padding:26px; border:1px solid var(--line); border-radius:var(--radius); background:var(--panel-bg); }
-    .contact-panel strong,.contact-panel span { display:block; }
-    .contact-panel strong { font-size:1.2rem; }
-    .contact-panel span { color:var(--muted); }
-    .contact-actions { display:flex; flex-wrap:wrap; gap:10px; }
+
+    .panel {
+      padding: 28px;
+    }
+
+    .panel p {
+      color: var(--muted);
+      margin: 0 0 14px;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .stat {
+      padding: 20px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--stat-bg);
+    }
+
+    .stat strong {
+      display: block;
+      font-size: 1.75rem;
+      color: var(--accent-2);
+      line-height: 1.2;
+    }
+
+    .stat span {
+      color: var(--muted);
+      font-size: .85rem;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .skill-card {
+      padding: 22px;
+    }
+
+    .skill-card h3 {
+      margin: 0 0 14px;
+      font-size: 1.05rem;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tag {
+      color: var(--tag-text);
+      background: var(--tag-bg);
+      border: 1px solid rgba(88, 166, 255, .2);
+      border-radius: 999px;
+      padding: 5px 10px;
+      font-size: .81rem;
+    }
+
+    .experience-list {
+      display: grid;
+      gap: 15px;
+    }
+
+    .experience-card {
+      padding: 23px 25px;
+    }
+
+    .experience-top {
+      display: flex;
+      justify-content: space-between;
+      gap: 18px;
+      align-items: flex-start;
+    }
+
+    .experience-card h3 {
+      margin: 0;
+      font-size: 1.12rem;
+    }
+
+    .role {
+      color: var(--accent-2);
+      font-weight: 650;
+      margin-top: 2px;
+    }
+
+    .date {
+      white-space: nowrap;
+      color: var(--muted);
+      font-size: .88rem;
+    }
+
+    .experience-card ul {
+      color: var(--muted);
+      margin: 13px 0 12px;
+      padding-left: 19px;
+    }
+
+    .experience-card li {
+      margin: 5px 0;
+    }
+
+    .tools {
+      color: #c6d5e9;
+      font-size: .86rem;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .project-card {
+      min-height: 230px;
+      padding: 25px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .project-view-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 8px;
+      margin: -12px 0 18px;
+    }
+
+    .view-label {
+      color: var(--muted);
+      font-size: .88rem;
+      margin-right: 4px;
+    }
+
+    .view-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 13px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: var(--surface);
+      color: var(--muted);
+      font: inherit;
+      font-size: .88rem;
+      cursor: pointer;
+      transition: .2s ease;
+    }
+
+    .view-toggle:hover {
+      border-color: var(--accent);
+      color: var(--text);
+    }
+
+    .view-toggle.active {
+      background: var(--tag-bg);
+      color: var(--accent-2);
+      border-color: var(--accent);
+      font-weight: 700;
+    }
+
+    .projects-grid.list-view {
+      grid-template-columns: 1fr;
+    }
+
+    .project-number {
+      color: var(--accent);
+      font-size: .8rem;
+      font-weight: 800;
+      letter-spacing: .13em;
+    }
+
+    .project-card h3 {
+      margin: 12px 0 8px;
+      font-size: 1.25rem;
+    }
+
+    .project-card p {
+      color: var(--muted);
+      margin: 0 0 18px;
+    }
+
+    .project-card .tags {
+      margin-top: auto;
+    }
+
+    .project-note {
+      color: var(--muted);
+      font-size: .9rem;
+      margin-top: 16px;
+    }
+
+    .education-grid {
+      display: grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap: 18px;
+    }
+
+    .education-card {
+      padding: 24px;
+    }
+
+    .education-card h3 {
+      margin: 0 0 5px;
+    }
+
+    .education-card p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .cert-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin-top: 13px;
+    }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 25px 0;
+      color: var(--muted);
+      font-size: .85rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .architecture-flow {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr auto 1fr auto 1fr;
+      gap: 10px;
+      align-items: stretch;
+    }
+
+    .architecture-stage {
+      min-width: 0;
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--panel-bg);
+    }
+
+    .architecture-stage span {
+      color: var(--accent-2);
+      font-size: .7rem;
+      font-weight: 800;
+      letter-spacing: .1em;
+    }
+
+    .architecture-stage h3 {
+      margin: 8px 0 5px;
+      font-size: 1rem;
+    }
+
+    .architecture-stage p {
+      margin: 0;
+      color: var(--muted);
+      font-size: .86rem;
+    }
+
+    .architecture-arrow {
+      align-self: center;
+      color: var(--accent);
+      font-size: 1.35rem;
+      font-weight: 800;
+    }
+
+    .architecture-footnote {
+      color: var(--muted);
+      font-size: .88rem;
+      margin: 14px 0 22px;
+    }
+
+    .evidence-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    .evidence-card {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      padding: 19px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--stat-bg);
+    }
+
+    .evidence-card strong {
+      color: var(--text);
+    }
+
+    .evidence-card span {
+      color: var(--muted);
+      font-size: .88rem;
+    }
+
+    .evidence-card a {
+      color: var(--accent-2);
+      font-size: .88rem;
+      font-weight: 700;
+      margin-top: auto;
+      padding-top: 6px;
+    }
+
+    .contact-panel {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      padding: 26px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--panel-bg);
+    }
+
+    .contact-panel strong,
+    .contact-panel span {
+      display: block;
+    }
+
+    .contact-panel strong {
+      font-size: 1.2rem;
+    }
+
+    .contact-panel span {
+      color: var(--muted);
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
     @media (max-width: 850px) {
-      .skills-grid { grid-template-columns: repeat(2, 1fr); }
-      .about-grid, .education-grid { grid-template-columns: 1fr; }
-      .architecture-flow { grid-template-columns:1fr; }
-      .architecture-arrow { transform:rotate(90deg); justify-self:center; }
-      .evidence-grid { grid-template-columns:1fr; }
-      .contact-panel { align-items:flex-start; flex-direction:column; }
+      .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .about-grid,
+      .education-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .architecture-flow {
+        grid-template-columns: 1fr;
+      }
+
+      .architecture-arrow {
+        transform: rotate(90deg);
+        justify-self: center;
+      }
+
+      .evidence-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-panel {
+        align-items: flex-start;
+        flex-direction: column;
+      }
     }
+
     @media (max-width: 640px) {
-      .container { width: min(100% - 30px, var(--max)); }
-      .nav { min-height: 64px; }
-      .menu-toggle { display: inline-flex; }
-      .theme-picker span { display: none; }
-      .nav-links { display: none; position: absolute; top: 64px; left: 0; right: 0; padding: 18px 22px 22px; flex-direction: column; align-items: flex-start; background: var(--surface); border-bottom: 1px solid var(--line); }
-      .nav-links.open { display: flex; }
-      .hero { padding: 78px 0 65px; }
-      section { padding: 58px 0; }
-      .skills-grid, .projects-grid { grid-template-columns: 1fr; }
-      .contact-actions { width:100%; }
-      .contact-actions .button { flex:1 1 100%; }
-      .project-view-toolbar { justify-content:flex-start; }
-      .experience-top { display: block; }
-      .date { display: block; margin-top: 5px; }
-      .stats { grid-template-columns: 1fr 1fr; }
+      .container {
+        width: min(100% - 30px, var(--max));
+      }
+
+      .nav {
+        min-height: 64px;
+      }
+
+      .menu-toggle {
+        display: inline-flex;
+      }
+
+      .theme-picker span {
+        display: none;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 64px;
+        left: 0;
+        right: 0;
+        padding: 18px 22px 22px;
+        flex-direction: column;
+        align-items: flex-start;
+        background: var(--surface);
+        border-bottom: 1px solid var(--line);
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .hero {
+        padding: 78px 0 65px;
+      }
+
+      section {
+        padding: 58px 0;
+      }
+
+      .skills-grid,
+      .projects-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-actions {
+        width: 100%;
+      }
+
+      .contact-actions .button {
+        flex: 1 1 100%;
+      }
+
+      .project-view-toolbar {
+        justify-content: flex-start;
+      }
+
+      .experience-top {
+        display: block;
+      }
+
+      .date {
+        display: block;
+        margin-top: 5px;
+      }
+
+      .stats {
+        grid-template-columns: 1fr 1fr;
+      }
     }
   </style>
 </head>
+
 <body>
   <header class="site-header">
     <div class="container nav">
       <a class="brand" href="#home">NOEL<span>.</span></a>
       <nav class="nav-links" id="navLinks" aria-label="Main navigation">
-        <a href="#about">About</a><a href="#skills">Skills</a><a href="#architecture">Architecture</a><a href="#experience">Experience</a>
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#architecture">Architecture</a><a
+          href="#experience">Experience</a>
         <a href="#featured">Featured</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
       </nav>
       <div class="nav-actions">
@@ -261,13 +821,16 @@
         <div class="eyebrow">Data Engineer · SQL & ETL/ELT Specialist</div>
         <h1>Noel S. David<br /><span>Data Engineer</span></h1>
         <p class="hero-copy">
-          Data Engineer and SQL Developer with <strong>7+ years of experience</strong> building and supporting data pipelines, enterprise ETL solutions, and analytical datasets.
+          Data Engineer and SQL Developer with <strong>7+ years of experience</strong> building and supporting data
+          pipelines, enterprise ETL solutions, and analytical datasets.
         </p>
         <p class="hero-copy">
-          Core strengths: SQL, SSIS, Informatica BDM, Matillion, Python, data warehousing, and data integration. Hands-on portfolio work extends into PySpark, dbt, Airflow, DuckDB, and modern analytics engineering.
+          Core strengths: SQL, SSIS, Informatica BDM, Matillion, Python, data warehousing, and data integration.
+          Hands-on portfolio work extends into PySpark, dbt, Airflow, DuckDB, and modern analytics engineering.
         </p>
         <div class="hero-actions">
-          <a class="button primary" href="https://noeldavidresume.vercel.app" target="_blank" rel="noopener">View Interactive Resume ↗</a>
+          <a class="button primary" href="https://noeldavidresume.vercel.app" target="_blank" rel="noopener">View
+            Interactive Resume ↗</a>
           <a class="button secondary" href="#featured">Explore Technical Case Studies</a>
           <a class="button secondary" href="mailto:noelsdavid@gmail.com">Contact Me</a>
         </div>
@@ -284,7 +847,8 @@
         <div class="section-heading">
           <div class="eyebrow">Introduction</div>
           <h2>About Me</h2>
-          <p>Experienced in traditional data platforms, with a continuing focus on modern cloud and analytics engineering practices.</p>
+          <p>Experienced in traditional data platforms, with a continuing focus on modern cloud and analytics
+            engineering practices.</p>
         </div>
         <div class="about-grid">
           <div class="panel">
@@ -320,17 +884,49 @@
         <div class="section-heading">
           <div class="eyebrow">Technical toolkit</div>
           <h2>Skills & Technologies</h2>
-          <p>Core professional experience is separated from technologies demonstrated through hands-on portfolio projects.</p>
+          <p>Core professional experience is separated from technologies demonstrated through hands-on portfolio
+            projects.</p>
         </div>
         <div class="skills-grid">
-          <article class="skill-card"><h3>Professional Data Engineering</h3><div class="tags"><span class="tag">SQL / T-SQL</span><span class="tag">SSIS</span><span class="tag">Informatica BDM</span><span class="tag">Matillion</span><span class="tag">ETL Development</span><span class="tag">Data Integration</span></div></article>
-          <article class="skill-card"><h3>Programming & Data Processing</h3><div class="tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">VBA</span><span class="tag">SQL Optimization</span></div></article>
-          <article class="skill-card"><h3>Warehousing & Data Modelling</h3><div class="tags"><span class="tag">Data Warehousing</span><span class="tag">Dimensional Modelling</span><span class="tag">Fact & Dimension Tables</span><span class="tag">SCD Concepts</span><span class="tag">Medallion Architecture</span></div></article>
-          <article class="skill-card"><h3>Portfolio: Modern Data Stack</h3><div class="tags"><span class="tag">PySpark</span><span class="tag">dbt Core</span><span class="tag">Apache Airflow</span><span class="tag">DuckDB</span><span class="tag">GitHub Actions</span><span class="tag">Parquet</span></div></article>
-          <article class="skill-card"><h3>Databases & Cloud Platforms</h3><div class="tags"><span class="tag">SQL Server</span><span class="tag">MySQL</span><span class="tag">PostgreSQL</span><span class="tag">Snowflake</span><span class="tag">BigQuery</span><span class="tag">MongoDB</span><span class="tag">AWS S3</span><span class="tag">Azure</span><span class="tag">Alibaba Cloud DataWorks</span></div></article>
-          <article class="skill-card"><h3>BI & Data Operations</h3><div class="tags"><span class="tag">Power BI</span><span class="tag">Tableau</span><span class="tag">SSRS</span><span class="tag">Apache Kafka</span><span class="tag">Datadog</span><span class="tag">Git & GitHub</span><span class="tag">Jira</span><span class="tag">VS Code</span></div></article>
+          <article class="skill-card">
+            <h3>Professional Data Engineering</h3>
+            <div class="tags"><span class="tag">SQL / T-SQL</span><span class="tag">SSIS</span><span
+                class="tag">Informatica BDM</span><span class="tag">Matillion</span><span class="tag">ETL
+                Development</span><span class="tag">Data Integration</span></div>
+          </article>
+          <article class="skill-card">
+            <h3>Programming & Data Processing</h3>
+            <div class="tags"><span class="tag">Python</span><span class="tag">Pandas</span><span
+                class="tag">NumPy</span><span class="tag">VBA</span><span class="tag">SQL Optimization</span></div>
+          </article>
+          <article class="skill-card">
+            <h3>Warehousing & Data Modelling</h3>
+            <div class="tags"><span class="tag">Data Warehousing</span><span class="tag">Dimensional
+                Modelling</span><span class="tag">Fact & Dimension Tables</span><span class="tag">SCD
+                Concepts</span><span class="tag">Medallion Architecture</span></div>
+          </article>
+          <article class="skill-card">
+            <h3>Portfolio: Modern Data Stack</h3>
+            <div class="tags"><span class="tag">PySpark</span><span class="tag">dbt Core</span><span class="tag">Apache
+                Airflow</span><span class="tag">DuckDB</span><span class="tag">GitHub Actions</span><span
+                class="tag">Parquet</span></div>
+          </article>
+          <article class="skill-card">
+            <h3>Databases & Cloud Platforms</h3>
+            <div class="tags"><span class="tag">SQL Server</span><span class="tag">MySQL</span><span
+                class="tag">PostgreSQL</span><span class="tag">Snowflake</span><span class="tag">BigQuery</span><span
+                class="tag">MongoDB</span><span class="tag">AWS S3</span><span class="tag">Azure</span><span
+                class="tag">Alibaba Cloud DataWorks</span></div>
+          </article>
+          <article class="skill-card">
+            <h3>BI & Data Operations</h3>
+            <div class="tags"><span class="tag">Power BI</span><span class="tag">Tableau</span><span
+                class="tag">SSRS</span><span class="tag">Apache Kafka</span><span class="tag">Datadog</span><span
+                class="tag">Git & GitHub</span><span class="tag">Jira</span><span class="tag">VS Code</span></div>
+          </article>
         </div>
-        <p class="project-note">The Modern Data Stack technologies above are demonstrated in portfolio projects and should not be read as claims of equivalent production experience.</p>
+        <p class="project-note">The Modern Data Stack technologies above are demonstrated in portfolio projects and
+          should not be read as claims of equivalent production experience.</p>
       </div>
     </section>
 
@@ -339,22 +935,42 @@
         <div class="section-heading">
           <div class="eyebrow">How I build data solutions</div>
           <h2>Data Engineering Approach</h2>
-          <p>A practical view of the stages I work with across ingestion, transformation, data quality, orchestration, and analytics. Individual projects use the components relevant to their scope.</p>
+          <p>A practical view of the stages I work with across ingestion, transformation, data quality, orchestration,
+            and analytics. Individual projects use the components relevant to their scope.</p>
         </div>
         <div class="architecture-flow" aria-label="Illustrative data engineering workflow">
-          <article class="architecture-stage"><span>01 · INGEST</span><h3>Data Sources</h3><p>CSV files · JSON · REST APIs · relational databases</p></article>
+          <article class="architecture-stage"><span>01 · INGEST</span>
+            <h3>Data Sources</h3>
+            <p>CSV files · JSON · REST APIs · relational databases</p>
+          </article>
           <div class="architecture-arrow" aria-hidden="true">→</div>
-          <article class="architecture-stage"><span>02 · PROCESS</span><h3>Ingestion & Transformation</h3><p>Python · SQL · SSIS · Matillion · PySpark · dbt</p></article>
+          <article class="architecture-stage"><span>02 · PROCESS</span>
+            <h3>Ingestion & Transformation</h3>
+            <p>Python · SQL · SSIS · Matillion · PySpark · dbt</p>
+          </article>
           <div class="architecture-arrow" aria-hidden="true">→</div>
-          <article class="architecture-stage"><span>03 · ORGANIZE</span><h3>Curated Data</h3><p>Bronze · Silver · Gold · DuckDB · warehouse models</p></article>
+          <article class="architecture-stage"><span>03 · ORGANIZE</span>
+            <h3>Curated Data</h3>
+            <p>Bronze · Silver · Gold · DuckDB · warehouse models</p>
+          </article>
           <div class="architecture-arrow" aria-hidden="true">→</div>
-          <article class="architecture-stage"><span>04 · DELIVER</span><h3>Analytics & Reporting</h3><p>Power BI · Tableau · SQL analytics · Parquet</p></article>
+          <article class="architecture-stage"><span>04 · DELIVER</span>
+            <h3>Analytics & Reporting</h3>
+            <p>Power BI · Tableau · SQL analytics · Parquet</p>
+          </article>
         </div>
-        <div class="architecture-footnote">Orchestration, automated testing, and monitoring are applied where appropriate to the project design.</div>
+        <div class="architecture-footnote">Orchestration, automated testing, and monitoring are applied where
+          appropriate to the project design.</div>
         <div class="evidence-grid">
-          <article class="evidence-card"><strong>USGS API → PySpark</strong><span>Bronze–Silver–Gold transformations, validation, and analytical aggregates.</span><a href="case-studies/global-earthquake-analytics.html">Explore earthquake case study ↗</a></article>
-          <article class="evidence-card"><strong>Airflow → dbt → DuckDB</strong><span>JSON Lines ingestion, dbt tests, Gold customer sales model, and scheduled workflow.</span><a href="case-studies/airflow-dbt-duckdb.html">Explore orchestration case study ↗</a></article>
-          <article class="evidence-card"><strong>Python → DuckDB</strong><span>CSV validation, duplicate handling, Pytest checks, and CSV / Parquet outputs.</span><a href="case-studies/simple-sales-etl.html">Explore batch ETL case study ↗</a></article>
+          <article class="evidence-card"><strong>USGS API → PySpark</strong><span>Bronze–Silver–Gold transformations,
+              validation, and analytical aggregates.</span><a
+              href="case-studies/global-earthquake-analytics.html">Explore earthquake case study ↗</a></article>
+          <article class="evidence-card"><strong>Airflow → dbt → DuckDB</strong><span>JSON Lines ingestion, dbt tests,
+              Gold customer sales model, and scheduled workflow.</span><a
+              href="case-studies/airflow-dbt-duckdb.html">Explore orchestration case study ↗</a></article>
+          <article class="evidence-card"><strong>Python → DuckDB</strong><span>CSV validation, duplicate handling,
+              Pytest checks, and CSV / Parquet outputs.</span><a href="case-studies/simple-sales-etl.html">Explore batch
+              ETL case study ↗</a></article>
         </div>
       </div>
     </section>
@@ -368,56 +984,162 @@
         </div>
         <div class="experience-list">
           <article class="experience-card">
-            <div class="experience-top"><div><h3>LTI Mindtree (LTM) <span style="color:var(--muted);font-weight:400">· Client: Procter &amp; Gamble</span></h3><div class="role">Senior Specialist - Data Engineering</div></div><div class="date">Jun 2026 – Present</div></div>
-            <ul><li>Extract data from Power BI and Databricks and update and manage data in Excel report templates.</li><li>Run and maintain Excel macros for report generation.</li><li>Prepare and publish BRS reports on a daily, weekly, and monthly basis.</li><li>Perform basic data validation to help ensure report accuracy.</li><li>Coordinate with stakeholders on report reviews and queries, communicate report status, and support timely delivery.</li><li>Support minor tasks related to legacy SSIS and KNIME tools.</li></ul>
+            <div class="experience-top">
+              <div>
+                <h3>LTI Mindtree (LTM) <span style="color:var(--muted);font-weight:400">· Client: Procter &amp;
+                    Gamble</span></h3>
+                <div class="role">Senior Specialist - Data Engineering</div>
+              </div>
+              <div class="date">Jun 2026 – Present</div>
+            </div>
+            <ul>
+              <li>Extract data from Power BI and Databricks and update and manage data in Excel report templates.</li>
+              <li>Run and maintain Excel macros for report generation.</li>
+              <li>Prepare and publish BRS reports on a daily, weekly, and monthly basis.</li>
+              <li>Perform basic data validation to help ensure report accuracy.</li>
+              <li>Coordinate with stakeholders on report reviews and queries, communicate report status, and support
+                timely delivery.</li>
+              <li>Support minor tasks related to legacy SSIS and KNIME tools.</li>
+            </ul>
           </article>
           <article class="experience-card">
-            <div class="experience-top"><div><h3>Ascendion <span style="color:var(--muted);font-weight:400">· Client: GCash</span></h3><div class="role">Data Engineer</div></div><div class="date">May 2025 – Mar 2026</div></div>
-            <ul><li>Developed and supported automated data workflows and complex SQL queries across large datasets.</li><li>Identified workflow automation opportunities and supported reliable execution of scheduled pipelines.</li><li>Prepared technical requirements, data mappings, and workflow documentation.</li></ul>
+            <div class="experience-top">
+              <div>
+                <h3>Ascendion <span style="color:var(--muted);font-weight:400">· Client: GCash</span></h3>
+                <div class="role">Data Engineer</div>
+              </div>
+              <div class="date">May 2025 – Mar 2026</div>
+            </div>
+            <ul>
+              <li>Developed and supported automated data workflows and complex SQL queries across large datasets.</li>
+              <li>Identified workflow automation opportunities and supported reliable execution of scheduled pipelines.
+              </li>
+              <li>Prepared technical requirements, data mappings, and workflow documentation.</li>
+            </ul>
             <div class="tools">Tools: Alibaba Cloud DataWorks, Python, MySQL, OceanBase</div>
           </article>
           <article class="experience-card">
-            <div class="experience-top"><div><h3>Security Bank Corporation</h3><div class="role">Real-Time Data Systems (RTDS) Engineer</div></div><div class="date">Jun 2024 – Nov 2024</div></div>
-            <ul><li>Supported real-time data pipelines and production data systems.</li><li>Troubleshot Kafka consumers and SQL-based workflows and monitored system health.</li></ul>
+            <div class="experience-top">
+              <div>
+                <h3>Security Bank Corporation</h3>
+                <div class="role">Real-Time Data Systems (RTDS) Engineer</div>
+              </div>
+              <div class="date">Jun 2024 – Nov 2024</div>
+            </div>
+            <ul>
+              <li>Supported real-time data pipelines and production data systems.</li>
+              <li>Troubleshot Kafka consumers and SQL-based workflows and monitored system health.</li>
+            </ul>
             <div class="tools">Tools: MongoDB, SQL, Apache Kafka, Datadog, Jira</div>
           </article>
           <article class="experience-card">
-            <div class="experience-top"><div><h3>Collabera <span style="color:var(--muted);font-weight:400">· Client: UnionBank of the Philippines</span></h3><div class="role">ETL Developer</div></div><div class="date">Oct 2022 – Aug 2023</div></div>
-            <ul><li>Designed and developed ETL workflows using Informatica BDM and Hive for enterprise data warehouse solutions.</li><li>Gathered business requirements, prepared data mappings, and streamlined ETL jobs.</li></ul>
+            <div class="experience-top">
+              <div>
+                <h3>Collabera <span style="color:var(--muted);font-weight:400">· Client: UnionBank of the
+                    Philippines</span></h3>
+                <div class="role">ETL Developer</div>
+              </div>
+              <div class="date">Oct 2022 – Aug 2023</div>
+            </div>
+            <ul>
+              <li>Designed and developed ETL workflows using Informatica BDM and Hive for enterprise data warehouse
+                solutions.</li>
+              <li>Gathered business requirements, prepared data mappings, and streamlined ETL jobs.</li>
+            </ul>
             <div class="tools">Tools: Informatica BDM, Hive, Spark, Hadoop, MySQL</div>
           </article>
           <article class="experience-card">
-            <div class="experience-top"><div><h3>ConnectOS</h3><div class="role">Data Engineer</div></div><div class="date">Apr 2022 – Aug 2022</div></div>
-            <ul><li>Designed data pipelines for reporting and analytics and developed Tableau and Excel dashboards.</li><li>Contributed to ERDs, technical workflows, and process documentation.</li></ul>
+            <div class="experience-top">
+              <div>
+                <h3>ConnectOS</h3>
+                <div class="role">Data Engineer</div>
+              </div>
+              <div class="date">Apr 2022 – Aug 2022</div>
+            </div>
+            <ul>
+              <li>Designed data pipelines for reporting and analytics and developed Tableau and Excel dashboards.</li>
+              <li>Contributed to ERDs, technical workflows, and process documentation.</li>
+            </ul>
             <div class="tools">Tools: Matillion ETL, Python, Snowflake, Tableau, dbt Cloud, Zoho CRM</div>
           </article>
           <article class="experience-card">
-            <div class="experience-top"><div><h3>TOA Global</h3><div class="role">Data Engineer</div></div><div class="date">Dec 2021 – Mar 2022</div></div>
-            <ul><li>Built and maintained SSIS and SQL Server ETL pipelines and resolved data-quality issues.</li><li>Maintained technical documentation for ETL jobs and workflows.</li></ul>
+            <div class="experience-top">
+              <div>
+                <h3>TOA Global</h3>
+                <div class="role">Data Engineer</div>
+              </div>
+              <div class="date">Dec 2021 – Mar 2022</div>
+            </div>
+            <ul>
+              <li>Built and maintained SSIS and SQL Server ETL pipelines and resolved data-quality issues.</li>
+              <li>Maintained technical documentation for ETL jobs and workflows.</li>
+            </ul>
             <div class="tools">Tools: SSIS, SQL Server, JavaScript, SSMS, Trello</div>
           </article>
           <article class="experience-card">
-            <div class="experience-top"><div><h3>Cloudstaff</h3><div class="role">Software Engineer / Data Engineer</div></div><div class="date">Dec 2019 – Dec 2021</div></div>
-            <ul><li>Developed and optimized SQL Server stored procedures, views, and functions for BI reporting.</li><li>Automated ETL/ELT processes using SSIS and Python and applied query performance tuning.</li><li>Prepared optimized datasets and data models for Power BI and Tableau.</li></ul>
+            <div class="experience-top">
+              <div>
+                <h3>Cloudstaff</h3>
+                <div class="role">Software Engineer / Data Engineer</div>
+              </div>
+              <div class="date">Dec 2019 – Dec 2021</div>
+            </div>
+            <ul>
+              <li>Developed and optimized SQL Server stored procedures, views, and functions for BI reporting.</li>
+              <li>Automated ETL/ELT processes using SSIS and Python and applied query performance tuning.</li>
+              <li>Prepared optimized datasets and data models for Power BI and Tableau.</li>
+            </ul>
             <div class="tools">Tools: SQL Server, SSRS, SSIS, BigQuery, Python, Tableau, Power BI, Excel</div>
           </article>
           <article class="experience-card">
-            <div class="experience-top"><div><h3>Dnata Travel Inc.</h3><div class="role">Data Analyst</div></div><div class="date">Aug 2018 – Dec 2019</div></div>
-            <ul><li>Developed SSIS and Python ETL pipelines for data warehouse reporting.</li><li>Maintained SSRS reports, delivered ad-hoc reports and Power BI dashboards, and documented requirements.</li></ul>
+            <div class="experience-top">
+              <div>
+                <h3>Dnata Travel Inc.</h3>
+                <div class="role">Data Analyst</div>
+              </div>
+              <div class="date">Aug 2018 – Dec 2019</div>
+            </div>
+            <ul>
+              <li>Developed SSIS and Python ETL pipelines for data warehouse reporting.</li>
+              <li>Maintained SSRS reports, delivered ad-hoc reports and Power BI dashboards, and documented
+                requirements.</li>
+            </ul>
             <div class="tools">Tools: SQL Server, SSRS, SSIS, Python, Excel, Sisense, PostgreSQL, Salesforce</div>
           </article>
           <article class="experience-card">
-            <div class="experience-top"><div><h3>Cloudstaff</h3><div class="role">Software Engineer</div></div><div class="date">Jun 2015 – Aug 2018</div></div>
-            <ul><li>Developed web application features and converted legacy desktop reports into responsive web interfaces.</li><li>Managed deployments and coordinated with QA and business analysts to resolve issues.</li></ul>
+            <div class="experience-top">
+              <div>
+                <h3>Cloudstaff</h3>
+                <div class="role">Software Engineer</div>
+              </div>
+              <div class="date">Jun 2015 – Aug 2018</div>
+            </div>
+            <ul>
+              <li>Developed web application features and converted legacy desktop reports into responsive web
+                interfaces.</li>
+              <li>Managed deployments and coordinated with QA and business analysts to resolve issues.</li>
+            </ul>
             <div class="tools">Tools: CakePHP, jQuery, MySQL, Bootstrap, HTML5, REST APIs, RabbitMQ</div>
           </article>
           <article class="experience-card">
-            <div class="experience-top"><div><h3>Salmat Services</h3><div class="role">SQL Programmer</div></div><div class="date">Aug 2011 – Jun 2015</div></div>
-            <ul><li>Developed SQL Server stored procedures, T-SQL scripts, and SSIS packages for production data processing.</li><li>Created automated data extraction scripts and SSRS reports.</li></ul>
+            <div class="experience-top">
+              <div>
+                <h3>Salmat Services</h3>
+                <div class="role">SQL Programmer</div>
+              </div>
+              <div class="date">Aug 2011 – Jun 2015</div>
+            </div>
+            <ul>
+              <li>Developed SQL Server stored procedures, T-SQL scripts, and SSIS packages for production data
+                processing.</li>
+              <li>Created automated data extraction scripts and SSRS reports.</li>
+            </ul>
             <div class="tools">Tools: SQL Server, SSRS, SSIS, T-SQL, Visual Basic</div>
           </article>
         </div>
-        <p class="project-note">Earlier career: Softsys Technology Management — Total Quality Engineer (2009–2011); NCO Group Philippines — Reports Analyst (2008–2009); Etelecare Global Solutions / AOL — Customer Care & Reports Analyst (2000–2008).</p>
+        <p class="project-note">Earlier career: Softsys Technology Management — Total Quality Engineer (2009–2011); NCO
+          Group Philippines — Reports Analyst (2008–2009); Etelecare Global Solutions / AOL — Customer Care & Reports
+          Analyst (2000–2008).</p>
       </div>
     </section>
 
@@ -426,29 +1148,46 @@
         <div class="section-heading">
           <div class="eyebrow">Selected technical work</div>
           <h2>Featured Data Engineering Case Studies</h2>
-          <p>Three deeper project walkthroughs covering data ingestion, transformation, orchestration, validation, and analytical outputs. Each case study includes its architecture, implementation details, testing approach, and project links.</p>
+          <p>Three deeper project walkthroughs covering data ingestion, transformation, orchestration, validation, and
+            analytical outputs. Each case study includes its architecture, implementation details, testing approach, and
+            project links.</p>
         </div>
         <div class="projects-grid">
           <article class="project-card">
             <div class="project-number">01 · APACHE SPARK</div>
             <h3>Global Earthquake Analytics</h3>
-            <p>Process real USGS earthquake events through Bronze, Silver, and Gold layers using PySpark. Includes data validation, analytical aggregates, and a Streamlit exploration dashboard.</p>
-            <div class="tags"><span class="tag">PySpark</span><span class="tag">Spark SQL</span><span class="tag">USGS API</span><span class="tag">Medallion Architecture</span></div>
-            <div style="margin-top:20px;display:flex;gap:10px;flex-wrap:wrap"><a class="button primary" href="case-studies/global-earthquake-analytics.html">Read Technical Case Study ↗</a><a class="button" href="https://colab.research.google.com/github/davidnho/spark_portfolio/blob/master/notebooks/Global_Earthquake_Analytics.ipynb" target="_blank" rel="noopener">Run Notebook ↗</a></div>
+            <p>Process real USGS earthquake events through Bronze, Silver, and Gold layers using PySpark. Includes data
+              validation, analytical aggregates, and a Streamlit exploration dashboard.</p>
+            <div class="tags"><span class="tag">PySpark</span><span class="tag">Spark SQL</span><span class="tag">USGS
+                API</span><span class="tag">Medallion Architecture</span></div>
+            <div style="margin-top:20px;display:flex;gap:10px;flex-wrap:wrap"><a class="button primary"
+                href="case-studies/global-earthquake-analytics.html">Read Technical Case Study ↗</a><a class="button"
+                href="https://colab.research.google.com/github/davidnho/spark_portfolio/blob/master/notebooks/Global_Earthquake_Analytics.ipynb"
+                target="_blank" rel="noopener">Run Notebook ↗</a></div>
           </article>
           <article class="project-card">
             <div class="project-number">02 · ORCHESTRATED ELT</div>
             <h3>Airflow + dbt + DuckDB Pipeline</h3>
-            <p>Orchestrate CSV-to-JSONL ingestion, dbt transformations, DuckDB analytics, data tests, and scheduled GitHub Actions execution.</p>
-            <div class="tags"><span class="tag">Apache Airflow</span><span class="tag">dbt</span><span class="tag">DuckDB</span><span class="tag">GitHub Actions</span></div>
-            <div style="margin-top:20px;display:flex;gap:10px;flex-wrap:wrap"><a class="button primary" href="case-studies/airflow-dbt-duckdb.html">Read Technical Case Study ↗</a><a class="button" href="https://github.com/davidnho/airflow-dbt-json-duckdb/actions/runs/49650265097" target="_blank" rel="noopener">Latest Successful Run ↗</a></div>
+            <p>Orchestrate CSV-to-JSONL ingestion, dbt transformations, DuckDB analytics, data tests, and scheduled
+              GitHub Actions execution.</p>
+            <div class="tags"><span class="tag">Apache Airflow</span><span class="tag">dbt</span><span
+                class="tag">DuckDB</span><span class="tag">GitHub Actions</span></div>
+            <div style="margin-top:20px;display:flex;gap:10px;flex-wrap:wrap"><a class="button primary"
+                href="case-studies/airflow-dbt-duckdb.html">Read Technical Case Study ↗</a><a class="button"
+                href="https://github.com/davidnho/airflow-dbt-json-duckdb/actions/runs/49650265097" target="_blank"
+                rel="noopener">Latest Successful Run ↗</a></div>
           </article>
           <article class="project-card">
             <div class="project-number">03 · AUTOMATED BATCH ETL</div>
             <h3>Simple Sales ETL Pipeline</h3>
-            <p>Validate and clean sales CSV records with Python and Pandas, load curated data into DuckDB, publish CSV and Parquet outputs, and run Pytest checks.</p>
-            <div class="tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">DuckDB</span><span class="tag">Pytest</span></div>
-            <div style="margin-top:20px;display:flex;gap:10px;flex-wrap:wrap"><a class="button primary" href="case-studies/simple-sales-etl.html">Read Technical Case Study ↗</a><a class="button" href="https://github.com/davidnho/simple-sales-etl/actions/runs/49777236055" target="_blank" rel="noopener">Latest Successful Run ↗</a></div>
+            <p>Validate and clean sales CSV records with Python and Pandas, load curated data into DuckDB, publish CSV
+              and Parquet outputs, and run Pytest checks.</p>
+            <div class="tags"><span class="tag">Python</span><span class="tag">Pandas</span><span
+                class="tag">DuckDB</span><span class="tag">Pytest</span></div>
+            <div style="margin-top:20px;display:flex;gap:10px;flex-wrap:wrap"><a class="button primary"
+                href="case-studies/simple-sales-etl.html">Read Technical Case Study ↗</a><a class="button"
+                href="https://github.com/davidnho/simple-sales-etl/actions/runs/49777236055" target="_blank"
+                rel="noopener">Latest Successful Run ↗</a></div>
           </article>
         </div>
       </div>
@@ -459,121 +1198,184 @@
         <div class="section-heading">
           <div class="eyebrow">Selected work</div>
           <h2>All Projects</h2>
-          <p>Browse the complete project collection, including data engineering, data analysis, and business intelligence work. The three featured Data Engineering projects above include detailed technical case studies.</p>
+          <p>Browse the complete project collection, including data engineering, data analysis, and business
+            intelligence work. The three featured Data Engineering projects above include detailed technical case
+            studies.</p>
         </div>
         <div class="project-view-toolbar" role="group" aria-label="Project display options">
           <span class="view-label">View</span>
-          <button class="view-toggle active" id="gridViewBtn" type="button" aria-pressed="true"><span aria-hidden="true">▦</span> Grid</button>
-          <button class="view-toggle" id="listViewBtn" type="button" aria-pressed="false"><span aria-hidden="true">☷</span> List</button>
+          <button class="view-toggle active" id="gridViewBtn" type="button" aria-pressed="true"><span
+              aria-hidden="true">▦</span> Grid</button>
+          <button class="view-toggle" id="listViewBtn" type="button" aria-pressed="false"><span
+              aria-hidden="true">☷</span> List</button>
         </div>
         <div class="projects-grid" id="projectsGrid">
           <article class="project-card">
             <div class="project-number">DATA ENGINEERING · DATABRICKS</div>
             <h3>Databricks Retail Lakehouse — Medallion Architecture</h3>
-            <p>An in-progress end-to-end retail data engineering project built with Databricks Free Edition, PySpark, Delta Lake, and Unity Catalog. The project generates synthetic retail data and implements a Bronze–Silver–Gold lakehouse workflow for ingestion, transformation, data quality, and analytics-ready datasets.</p>
-            <p><strong>Current progress:</strong> Synthetic data generation and Bronze Delta ingestion completed. Silver transformations are being validated; Gold analytics and final data quality checks are next.</p>
+            <p>An in-progress end-to-end retail data engineering project built with Databricks Free Edition, PySpark,
+              Delta Lake, and Unity Catalog. The project generates synthetic retail data and implements a
+              Bronze–Silver–Gold lakehouse workflow for ingestion, transformation, data quality, and analytics-ready
+              datasets.</p>
+            <p><strong>Current progress:</strong> Synthetic data generation and Bronze Delta ingestion completed. Silver
+              transformations are being validated; Gold analytics and final data quality checks are next.</p>
             <div class="tags">
-              <span class="tag">Databricks</span><span class="tag">PySpark</span><span class="tag">Delta Lake</span><span class="tag">Unity Catalog</span><span class="tag">Medallion Architecture</span><span class="tag">Python</span><span class="tag">SQL</span>
+              <span class="tag">Databricks</span><span class="tag">PySpark</span><span class="tag">Delta
+                Lake</span><span class="tag">Unity Catalog</span><span class="tag">Medallion Architecture</span><span
+                class="tag">Python</span><span class="tag">SQL</span>
             </div>
             <div style="margin-top:20px;display:flex;gap:10px;flex-wrap:wrap">
-              <a class="button primary" href="https://github.com/davidnho/databricks-retail-engineering" target="_blank" rel="noopener">View GitHub Repository ↗</a>
-              <a class="button" href="https://github.com/davidnho/databricks-retail-engineering/tree/master/notebooks" target="_blank" rel="noopener">Explore Notebooks ↗</a>
+              <a class="button primary" href="https://github.com/davidnho/databricks-retail-engineering" target="_blank"
+                rel="noopener">View GitHub Repository ↗</a>
+              <a class="button" href="https://github.com/davidnho/databricks-retail-engineering/tree/master/notebooks"
+                target="_blank" rel="noopener">Explore Notebooks ↗</a>
             </div>
-            <p class="project-note">Project status: In progress. Pipeline execution and final validation are ongoing.</p>
+            <p class="project-note">Project status: In progress. Pipeline execution and final validation are ongoing.
+            </p>
           </article>
 
-          
+
           <article class="project-card">
             <div class="project-number">DATA ENGINEERING · APACHE SPARK</div>
             <h3>Global Earthquake Analytics — PySpark</h3>
-            <p>An end-to-end big-data analytics project using real earthquake events from the USGS API. The pipeline demonstrates a Bronze–Silver–Gold Medallion Architecture, data cleansing and validation, Spark SQL aggregations, and Parquet outputs. The notebook can be explored in Google Colab without installing Spark locally.</p>
-            <p><strong>Skills applied:</strong> Apache Spark, PySpark DataFrames, Spark SQL, REST API ingestion, data quality checks, Medallion Architecture, and analytical data modelling.</p>
+            <p>An end-to-end big-data analytics project using real earthquake events from the USGS API. The pipeline
+              demonstrates a Bronze–Silver–Gold Medallion Architecture, data cleansing and validation, Spark SQL
+              aggregations, and Parquet outputs. The notebook can be explored in Google Colab without installing Spark
+              locally.</p>
+            <p><strong>Skills applied:</strong> Apache Spark, PySpark DataFrames, Spark SQL, REST API ingestion, data
+              quality checks, Medallion Architecture, and analytical data modelling.</p>
             <div class="tags">
-              <span class="tag">Apache Spark</span><span class="tag">PySpark</span><span class="tag">Spark SQL</span><span class="tag">Python</span><span class="tag">USGS API</span><span class="tag">Medallion Architecture</span><span class="tag">Parquet</span><span class="tag">Google Colab</span>
+              <span class="tag">Apache Spark</span><span class="tag">PySpark</span><span class="tag">Spark
+                SQL</span><span class="tag">Python</span><span class="tag">USGS API</span><span class="tag">Medallion
+                Architecture</span><span class="tag">Parquet</span><span class="tag">Google Colab</span>
             </div>
             <div style="margin-top:20px;display:flex;gap:10px;flex-wrap:wrap">
-              <a class="button primary" href="https://colab.research.google.com/github/davidnho/spark_portfolio/blob/master/notebooks/Global_Earthquake_Analytics.ipynb" target="_blank" rel="noopener">Run Notebook in Google Colab ↗</a>
-              <a class="button" href="https://github.com/davidnho/spark_portfolio" target="_blank" rel="noopener">View Source Code ↗</a>
+              <a class="button primary"
+                href="https://colab.research.google.com/github/davidnho/spark_portfolio/blob/master/notebooks/Global_Earthquake_Analytics.ipynb"
+                target="_blank" rel="noopener">Run Notebook in Google Colab ↗</a>
+              <a class="button" href="https://github.com/davidnho/spark_portfolio" target="_blank" rel="noopener">View
+                Source Code ↗</a>
             </div>
           </article>
 
           <article class="project-card">
             <div class="project-number">DATA ENGINEERING · ORCHESTRATED ELT</div>
             <h3>Airflow + dbt JSON/DuckDB Pipeline</h3>
-            <p>A batch ELT pipeline orchestrated by Apache Airflow and transformed with dbt. It converts sample customer and sales CSV files into Bronze JSON Lines, cleans and transforms the data with dbt and DuckDB, builds a Gold customer sales summary, and exports the result as JSON.</p>
-            <p><strong>Skills applied:</strong> Apache Airflow orchestration, dbt transformations, DuckDB analytics, JSONL data processing, data modelling, and GitHub Actions automation.</p>
+            <p>A batch ELT pipeline orchestrated by Apache Airflow and transformed with dbt. It converts sample customer
+              and sales CSV files into Bronze JSON Lines, cleans and transforms the data with dbt and DuckDB, builds a
+              Gold customer sales summary, and exports the result as JSON.</p>
+            <p><strong>Skills applied:</strong> Apache Airflow orchestration, dbt transformations, DuckDB analytics,
+              JSONL data processing, data modelling, and GitHub Actions automation.</p>
             <div class="tags">
-              <span class="tag">Apache Airflow</span><span class="tag">dbt</span><span class="tag">DuckDB</span><span class="tag">JSON Lines</span><span class="tag">GitHub Actions</span><span class="tag">ELT</span>
+              <span class="tag">Apache Airflow</span><span class="tag">dbt</span><span class="tag">DuckDB</span><span
+                class="tag">JSON Lines</span><span class="tag">GitHub Actions</span><span class="tag">ELT</span>
             </div>
             <div style="margin-top:20px;display:flex;gap:10px;flex-wrap:wrap">
-              <a class="button primary" href="https://github.com/davidnho/airflow-dbt-json-duckdb/actions/workflows/pipeline.yml" target="_blank" rel="noopener">View Pipeline Workflow ↗</a>
-              <a class="button" href="https://github.com/davidnho/airflow-dbt-json-duckdb" target="_blank" rel="noopener">View Source Code ↗</a>
+              <a class="button primary"
+                href="https://github.com/davidnho/airflow-dbt-json-duckdb/actions/workflows/pipeline.yml"
+                target="_blank" rel="noopener">View Pipeline Workflow ↗</a>
+              <a class="button" href="https://github.com/davidnho/airflow-dbt-json-duckdb" target="_blank"
+                rel="noopener">View Source Code ↗</a>
             </div>
           </article>
           <article class="project-card">
             <div class="project-number">DATA ENGINEERING · AUTOMATED ETL</div>
             <h3>Simple Sales ETL Pipeline</h3>
-            <p>An automated batch ETL pipeline that extracts sales records from CSV, validates and cleans data with Python and Pandas, and loads curated datasets into DuckDB. It also produces CSV and Parquet outputs and regional sales summaries, with Pytest data-quality checks.</p>
-            <p><strong>Skills applied:</strong> Python, Pandas, data validation, batch ETL, DuckDB, CSV and Parquet processing, Pytest, and GitHub Actions automation.</p>
+            <p>An automated batch ETL pipeline that extracts sales records from CSV, validates and cleans data with
+              Python and Pandas, and loads curated datasets into DuckDB. It also produces CSV and Parquet outputs and
+              regional sales summaries, with Pytest data-quality checks.</p>
+            <p><strong>Skills applied:</strong> Python, Pandas, data validation, batch ETL, DuckDB, CSV and Parquet
+              processing, Pytest, and GitHub Actions automation.</p>
             <div class="tags">
-              <span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">DuckDB</span><span class="tag">GitHub Actions</span><span class="tag">Pytest</span><span class="tag">Parquet</span>
+              <span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">DuckDB</span><span
+                class="tag">GitHub Actions</span><span class="tag">Pytest</span><span class="tag">Parquet</span>
             </div>
             <div style="margin-top:20px;display:flex;gap:10px;flex-wrap:wrap">
-              <a class="button primary" href="https://github.com/davidnho/simple-sales-etl/actions/workflows/etl.yml" target="_blank" rel="noopener">View ETL Workflow ↗</a>
-              <a class="button" href="https://github.com/davidnho/simple-sales-etl" target="_blank" rel="noopener">View Source Code ↗</a>
+              <a class="button primary" href="https://github.com/davidnho/simple-sales-etl/actions/workflows/etl.yml"
+                target="_blank" rel="noopener">View ETL Workflow ↗</a>
+              <a class="button" href="https://github.com/davidnho/simple-sales-etl" target="_blank" rel="noopener">View
+                Source Code ↗</a>
             </div>
           </article>
-<article class="project-card">
+          <article class="project-card">
             <div class="project-number">EXCEL PROJECT · 02</div>
             <h3>Sales Analytics Excel Lab</h3>
-            <p>An Excel-based sales analytics project designed to explore sales performance and turn spreadsheet data into useful business insights. The workbook is available to download and explore.</p>
-            <p><strong>Skills applied:</strong> Microsoft Excel, spreadsheet analytics, sales analysis, data organization, formula-based analysis, and reporting.</p>
+            <p>An Excel-based sales analytics project designed to explore sales performance and turn spreadsheet data
+              into useful business insights. The workbook is available to download and explore.</p>
+            <p><strong>Skills applied:</strong> Microsoft Excel, spreadsheet analytics, sales analysis, data
+              organization, formula-based analysis, and reporting.</p>
             <div class="tags">
-              <span class="tag">Microsoft Excel</span><span class="tag">Sales Analytics</span><span class="tag">Data Analysis</span><span class="tag">Spreadsheet Modeling</span><span class="tag">Reporting</span>
+              <span class="tag">Microsoft Excel</span><span class="tag">Sales Analytics</span><span class="tag">Data
+                Analysis</span><span class="tag">Spreadsheet Modeling</span><span class="tag">Reporting</span>
             </div>
             <div style="margin-top:20px">
-              <a class="button primary" href="assets/Sales_Analytics_Excel_Lab.xlsm" download>Download Excel Workbook ↓</a>
+              <a class="button primary" href="assets/Sales_Analytics_Excel_Lab.xlsm" download>Download Excel Workbook
+                ↓</a>
             </div>
           </article>
           <article class="project-card">
             <div class="project-number">TABLEAU PROJECT · TITANIC</div>
             <h3>Titanic Report — Survival Analysis</h3>
-            <p>An interactive Tableau report exploring the Titanic training dataset from Kaggle. The dashboard presents the dataset through visual analysis to support exploration of passenger information and survival patterns.</p>
+            <p>An interactive Tableau report exploring the Titanic training dataset from Kaggle. The dashboard presents
+              the dataset through visual analysis to support exploration of passenger information and survival patterns.
+            </p>
             <p><strong>Data source:</strong> Kaggle Titanic training dataset.</p>
             <div class="tags">
-              <span class="tag">Tableau</span><span class="tag">Kaggle Dataset</span><span class="tag">Data Visualization</span><span class="tag">Exploratory Data Analysis</span><span class="tag">Dashboard Design</span>
+              <span class="tag">Tableau</span><span class="tag">Kaggle Dataset</span><span class="tag">Data
+                Visualization</span><span class="tag">Exploratory Data Analysis</span><span class="tag">Dashboard
+                Design</span>
             </div>
             <div style="margin-top:20px">
-              <a class="button primary" href="https://public.tableau.com/views/TitanicReport_17418454225800/TitanicOverview?:showVizHome=no" target="_blank" rel="noopener">View Titanic Report on Tableau Public ↗</a>
+              <a class="button primary"
+                href="https://public.tableau.com/views/TitanicReport_17418454225800/TitanicOverview?:showVizHome=no"
+                target="_blank" rel="noopener">View Titanic Report on Tableau Public ↗</a>
             </div>
           </article>
           <article class="project-card">
             <div class="project-number">TABLEAU PROJECT · 03</div>
             <h3>Customer Analysis Dashboard</h3>
-            <p>An interactive Tableau dashboard focused on customer analysis. The visualization presents customer-related data in an accessible dashboard format to support exploration of patterns and business insights.</p>
-            <p><strong>Skills applied:</strong> Tableau, data visualization, dashboard development, customer analytics, interactive reporting, analytical storytelling, and presenting business insights.</p>
+            <p>An interactive Tableau dashboard focused on customer analysis. The visualization presents
+              customer-related data in an accessible dashboard format to support exploration of patterns and business
+              insights.</p>
+            <p><strong>Skills applied:</strong> Tableau, data visualization, dashboard development, customer analytics,
+              interactive reporting, analytical storytelling, and presenting business insights.</p>
             <div class="tags">
-              <span class="tag">Tableau</span><span class="tag">Data Visualization</span><span class="tag">Dashboard Design</span><span class="tag">Customer Analytics</span><span class="tag">Interactive Reporting</span><span class="tag">Data Analysis</span><span class="tag">Data Storytelling</span>
+              <span class="tag">Tableau</span><span class="tag">Data Visualization</span><span class="tag">Dashboard
+                Design</span><span class="tag">Customer Analytics</span><span class="tag">Interactive
+                Reporting</span><span class="tag">Data Analysis</span><span class="tag">Data Storytelling</span>
             </div>
             <div style="margin-top:20px">
-              <a class="button primary" href="https://public.tableau.com/views/CustomerAnalysis_17429185913110/Main?:showVizHome=no" target="_blank" rel="noopener">View on Tableau Public ↗</a>
+              <a class="button primary"
+                href="https://public.tableau.com/views/CustomerAnalysis_17429185913110/Main?:showVizHome=no"
+                target="_blank" rel="noopener">View on Tableau Public ↗</a>
             </div>
           </article>
-          
-          
+
+
           <article class="project-card">
             <div class="project-number">POWER BI PROJECT · 04</div>
             <h3>Coca-Cola Sales Dashboard — 2022</h3>
-            <p>An interactive Power BI sales dashboard providing an overview of Coca-Cola product sales performance across different regions and time periods. The report uses customized colors and visual settings to present the sales information in a clear, interactive format.</p>
-            <p><strong>Skills applied:</strong> Microsoft Power BI, interactive dashboard development, data visualization, sales performance analysis, regional analysis, time-period analysis, report design, and visual formatting/customization.</p>
+            <p>An interactive Power BI sales dashboard providing an overview of Coca-Cola product sales performance
+              across different regions and time periods. The report uses customized colors and visual settings to
+              present the sales information in a clear, interactive format.</p>
+            <p><strong>Skills applied:</strong> Microsoft Power BI, interactive dashboard development, data
+              visualization, sales performance analysis, regional analysis, time-period analysis, report design, and
+              visual formatting/customization.</p>
             <div class="tags">
-              <span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Data Visualization</span><span class="tag">Sales Analytics</span><span class="tag">Regional Analysis</span><span class="tag">Time-Series Analysis</span><span class="tag">Dashboard Design</span><span class="tag">Visual Customization</span>
+              <span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Data
+                Visualization</span><span class="tag">Sales Analytics</span><span class="tag">Regional
+                Analysis</span><span class="tag">Time-Series Analysis</span><span class="tag">Dashboard
+                Design</span><span class="tag">Visual Customization</span>
             </div>
             <div style="margin-top:20px;display:flex;gap:10px;flex-wrap:wrap">
-              <a class="button primary" href="assets/Coca_Cola_Sales_Dashboard_2022.pbix" download>Download Power BI File ↓</a>
-              <a class="button" href="https://youtu.be/nkmHqs1I_z0?list=PLCZxHKdpVXC5D0QzNehI-n-14SXxaGwfO" target="_blank" rel="noopener">Tutorial Inspiration ↗</a>
+              <a class="button primary" href="assets/Coca_Cola_Sales_Dashboard_2022.pbix" download>Download Power BI
+                File ↓</a>
+              <a class="button" href="https://youtu.be/nkmHqs1I_z0?list=PLCZxHKdpVXC5D0QzNehI-n-14SXxaGwfO"
+                target="_blank" rel="noopener">Tutorial Inspiration ↗</a>
             </div>
-            <p class="project-note">Inspired by a tutorial from <a href="https://www.youtube.com/@KenjiExplains" target="_blank" rel="noopener">Kenji Explains</a>. Colors and visual settings were customized for this version.</p>
+            <p class="project-note">Inspired by a tutorial from <a href="https://www.youtube.com/@KenjiExplains"
+                target="_blank" rel="noopener">Kenji Explains</a>. Colors and visual settings were customized for this
+              version.</p>
           </article>
         </div>
         <p class="project-note">Additional portfolio projects will be added as they are completed.</p>
@@ -582,7 +1384,10 @@
 
     <section id="education">
       <div class="container">
-        <div class="section-heading"><div class="eyebrow">Learning & development</div><h2>Education & Professional Development</h2></div>
+        <div class="section-heading">
+          <div class="eyebrow">Learning & development</div>
+          <h2>Education & Professional Development</h2>
+        </div>
         <div class="education-grid">
           <article class="education-card">
             <h3>Bachelor of Science in Business Management</h3>
@@ -591,7 +1396,9 @@
           <article class="education-card">
             <h3>Professional Development</h3>
             <p>Selected training and guided learning</p>
-            <div class="cert-list"><span class="tag">Microsoft Fabric · DataCamp</span><span class="tag">Databricks · DataCamp / Coursera</span><span class="tag">Apache Spark · DataCamp / Coursera</span><span class="tag">Azure Data Factory · DataCamp</span></div>
+            <div class="cert-list"><span class="tag">Microsoft Fabric · DataCamp</span><span class="tag">Databricks ·
+                DataCamp / Coursera</span><span class="tag">Apache Spark · DataCamp / Coursera</span><span
+                class="tag">Azure Data Factory · DataCamp</span></div>
           </article>
         </div>
       </div>
@@ -602,15 +1409,18 @@
         <div class="section-heading">
           <div class="eyebrow">Let's connect</div>
           <h2>Contact</h2>
-          <p>Interested in Data Engineer, Senior Data Engineer, ETL Developer, or Analytics Engineer opportunities. Feel free to reach out.</p>
+          <p>Interested in Data Engineer, Senior Data Engineer, ETL Developer, or Analytics Engineer opportunities. Feel
+            free to reach out.</p>
         </div>
         <div class="contact-panel">
           <div><strong>Noel S. David</strong><span>Data Engineer · SQL & ETL/ELT Specialist</span></div>
           <div class="contact-actions">
             <a class="button primary" href="mailto:noelsdavid@gmail.com">Email Me ↗</a>
-            <a class="button secondary" href="https://www.linkedin.com/in/noelsdavid" target="_blank" rel="noopener">LinkedIn ↗</a>
+            <a class="button secondary" href="https://www.linkedin.com/in/noelsdavid" target="_blank"
+              rel="noopener">LinkedIn ↗</a>
             <a class="button secondary" href="https://github.com/davidnho" target="_blank" rel="noopener">GitHub ↗</a>
-            <a class="button secondary" href="https://noeldavidresume.vercel.app" target="_blank" rel="noopener">Interactive Resume ↗</a>
+            <a class="button secondary" href="https://noeldavidresume.vercel.app" target="_blank"
+              rel="noopener">Interactive Resume ↗</a>
           </div>
         </div>
       </div>
@@ -618,7 +1428,10 @@
 
   </main>
 
-  <footer><div class="container footer-inner"><span>© <span id="year"></span> Noel S. David. All rights reserved.</span><span>Data Engineering · SQL · ETL/ELT · Analytics</span></div></footer>
+  <footer>
+    <div class="container footer-inner"><span>© <span id="year"></span> Noel S. David. All rights
+        reserved.</span><span>Data Engineering · SQL · ETL/ELT · Analytics</span></div>
+  </footer>
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();
 
@@ -640,7 +1453,7 @@
       if (metaThemeColor) {
         const isLight = selectedTheme === "light" ||
           (selectedTheme === "system" && window.matchMedia &&
-           window.matchMedia("(prefers-color-scheme: light)").matches);
+            window.matchMedia("(prefers-color-scheme: light)").matches);
         metaThemeColor.setAttribute("content", isLight ? "#f4f7fb" : "#0b1220");
       }
     }
@@ -670,10 +1483,10 @@
       listViewBtn.classList.toggle("active", isList);
       gridViewBtn.setAttribute("aria-pressed", String(!isList));
       listViewBtn.setAttribute("aria-pressed", String(isList));
-      try { localStorage.setItem("portfolio-project-view", isList ? "list" : "grid"); } catch (error) {}
+      try {localStorage.setItem("portfolio-project-view", isList ? "list" : "grid");} catch (error) { }
     }
     let savedProjectView = "grid";
-    try { if (localStorage.getItem("portfolio-project-view") === "list") savedProjectView = "list"; } catch (error) {}
+    try {if (localStorage.getItem("portfolio-project-view") === "list") savedProjectView = "list";} catch (error) { }
     setProjectView(savedProjectView);
     gridViewBtn.addEventListener("click", () => setProjectView("grid"));
     listViewBtn.addEventListener("click", () => setProjectView("list"));
@@ -690,4 +1503,5 @@
     }));
   </script>
 </body>
+
 </html>
