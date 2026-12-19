@@ -1213,25 +1213,18 @@
           <article class="project-card">
             <div class="project-number">DATA ENGINEERING · DATABRICKS</div>
             <h3>Databricks Retail Lakehouse — Medallion Architecture</h3>
-            <p>An in-progress end-to-end retail data engineering project built with Databricks Free Edition, PySpark,
-              Delta Lake, and Unity Catalog. The project generates synthetic retail data and implements a
-              Bronze–Silver–Gold lakehouse workflow for ingestion, transformation, data quality, and analytics-ready
-              datasets.</p>
-            <p><strong>Current progress:</strong> Synthetic data generation and Bronze Delta ingestion completed. Silver
-              transformations are being validated; Gold analytics and final data quality checks are next.</p>
+            <p>An end-to-end retail lakehouse implementation using Databricks Free Edition, PySpark, Delta Lake, and Unity Catalog. Synthetic retail data flows through Bronze ingestion, Silver cleansing and enrichment, and Gold business aggregates for analytics.</p>
+            <p><strong>Implementation:</strong> Five ordered Databricks notebooks, reusable Python data-quality helpers, pytest checks, GitHub Actions workflow, architecture documentation, data dictionary, and ready-to-run Gold SQL queries.</p>
+            <p><strong>Verified in Databricks:</strong> Synthetic source generation (200 customers, 50 products, 1,000 orders) and Bronze Delta ingestion. Silver, Gold, and end-to-end quality gates still require final workspace execution.</p>
             <div class="tags">
-              <span class="tag">Databricks</span><span class="tag">PySpark</span><span class="tag">Delta
-                Lake</span><span class="tag">Unity Catalog</span><span class="tag">Medallion Architecture</span><span
-                class="tag">Python</span><span class="tag">SQL</span>
+              <span class="tag">Databricks Free Edition</span><span class="tag">PySpark</span><span class="tag">Delta Lake</span><span class="tag">Unity Catalog</span><span class="tag">Medallion Architecture</span><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">GitHub Actions</span>
             </div>
             <div style="margin-top:20px;display:flex;gap:10px;flex-wrap:wrap">
-              <a class="button primary" href="https://github.com/davidnho/databricks-retail-engineering" target="_blank"
-                rel="noopener">View GitHub Repository ↗</a>
-              <a class="button" href="https://github.com/davidnho/databricks-retail-engineering/tree/master/notebooks"
-                target="_blank" rel="noopener">Explore Notebooks ↗</a>
+              <a class="button primary" href="https://github.com/davidnho/databricks-retail-engineering" target="_blank" rel="noopener">View GitHub Repository ↗</a>
+              <a class="button" href="https://github.com/davidnho/databricks-retail-engineering/tree/master/notebooks" target="_blank" rel="noopener">Explore Notebooks ↗</a>
+              <a class="button" href="https://github.com/davidnho/databricks-retail-engineering/blob/master/docs/ANALYTICS_QUERIES.sql" target="_blank" rel="noopener">View Gold SQL ↗</a>
             </div>
-            <p class="project-note">Project status: In progress. Pipeline execution and final validation are ongoing.
-            </p>
+            <p class="project-note">Status: Implementation files published; final Silver/Gold execution and Databricks validation in progress.</p>
           </article>
 
 
